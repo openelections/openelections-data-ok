@@ -1,2 +1,5 @@
 tmp/
 .Rproj.user
+raw/
+__pycache__/
+.DS_Store
