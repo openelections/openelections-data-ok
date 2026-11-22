@@ -114,12 +114,13 @@ def parse_office(race_description):
     u = d.upper()
 
     term = r"(?: \(UNEXPIRED TERM\))?$"
+    term_tag = " (Unexpired Term)" if "UNEXPIRED TERM" in u else ""
     m = re.match(r"(?:FOR )?STATE SENAT(?:E|OR)(?: DISTRICT)?\s+(\d+)" + term, u)
     if m:
-        return "State Senate", m.group(1)
+        return "State Senate" + term_tag, m.group(1)
     m = re.match(r"(?:FOR )?STATE REPRESENTATIVE(?: DISTRICT)?\s+(\d+)" + term, u)
     if m:
-        return "State House", m.group(1)
+        return "State House" + term_tag, m.group(1)
     m = re.match(r"(?:FOR )?UNITED STATES REPRESENTATIVE.*?(\d+)$", u)
     if m:
         return "U.S. House", str(int(m.group(1)))
@@ -164,6 +165,7 @@ def rows_to_oe(rows, level, elecdate):
     out = []
     for r in rows:
         rec = {k: "" for k in (PRECINCT_FIELDS if level == "precinct" else COUNTY_FIELDS)}
+        rec["_race_number"] = r.get("race_number", "")
         rec["absentee_mail"] = r.get("cand_absmail_votes", "")
         rec["early_voting"] = r.get("cand_early_votes", "")
         rec["election_day"] = r.get("cand_elecday_votes", "")
@@ -185,6 +187,35 @@ def rows_to_oe(rows, level, elecdate):
     return out
 
 
+def disambiguate(rows):
+    """Make office names unique within a county when two ENR races share one
+    description.
+
+    The raw extract occasionally lists distinct races (e.g. a city's two
+    identically-described ballot propositions) that differ only by race
+    number. When two race numbers in the same county map to the same
+    office/district and share candidate names, append " (Race <n>)" so each
+    race keeps its own rows (and the data passes duplicate checks).
+    """
+    groups = defaultdict(lambda: defaultdict(set))  # key -> race_number -> candidates
+    for r in rows:
+        groups[(r["county"], r["office"], r["district"])][r["_race_number"]].add(r["candidate"])
+    suffix = {}
+    for key, races in groups.items():
+        if len(races) < 2:
+            continue
+        cands = list(races.values())
+        if any(a & b for i, a in enumerate(cands) for b in cands[i + 1:]):
+            for race in sorted(races):
+                suffix[(key[0], key[1], key[2], race)] = " (Race %d)" % int(race)
+    for r in rows:
+        tag = suffix.get((r["county"], r["office"], r["district"], r["_race_number"]))
+        if tag:
+            r["office"] += tag
+        del r["_race_number"]
+    return rows
+
+
 def convert(elecdate, election, rawdir, year_dir):
     county_src = os.path.join(rawdir, elecdate + "_CountyResults.csv")
     precinct_src = os.path.join(rawdir, elecdate + "_PrecinctResults.csv")
@@ -194,7 +225,7 @@ def convert(elecdate, election, rawdir, year_dir):
 
     os.makedirs(year_dir, exist_ok=True)
     for src, level in ((county_src, "county"), (precinct_src, "precinct")):
-        rows = rows_to_oe(read_extract_csv(src), level, elecdate)
+        rows = disambiguate(rows_to_oe(read_extract_csv(src), level, elecdate))
         fields = COUNTY_FIELDS if level == "county" else PRECINCT_FIELDS
         dest = os.path.join(year_dir, "%s__ok__%s__%s.csv" % (elecdate, election, level))
         with open(dest, "w", newline="") as f:

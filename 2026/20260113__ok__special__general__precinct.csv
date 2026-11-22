@@ -1,53 +1,53 @@
 county,precinct,office,district,candidate,party,absentee_mail,early_voting,election_day,votes
-Creek,190311,State House,35,DILLON TRAVIS,REP,0,0,79,79
-Creek,190311,State House,35,MIKE WATERS,REP,0,0,22,22
-Creek,190405,State House,35,DILLON TRAVIS,REP,0,3,74,77
-Creek,190405,State House,35,MIKE WATERS,REP,0,0,8,8
-Creek,190406,State House,35,DILLON TRAVIS,REP,0,0,58,58
-Creek,190406,State House,35,MIKE WATERS,REP,0,0,4,4
-Noble,520101,State House,35,DILLON TRAVIS,REP,0,10,60,70
-Noble,520101,State House,35,MIKE WATERS,REP,0,1,9,10
-Noble,520105,State House,35,DILLON TRAVIS,REP,0,0,11,11
-Noble,520105,State House,35,MIKE WATERS,REP,0,0,1,1
-Noble,520201,State House,35,DILLON TRAVIS,REP,0,6,23,29
-Noble,520201,State House,35,MIKE WATERS,REP,0,1,3,4
-Noble,520203,State House,35,DILLON TRAVIS,REP,1,8,30,39
-Noble,520203,State House,35,MIKE WATERS,REP,0,2,7,9
-Noble,520305,State House,35,DILLON TRAVIS,REP,0,2,79,81
-Noble,520305,State House,35,MIKE WATERS,REP,2,1,27,30
-Noble,520307,State House,35,DILLON TRAVIS,REP,4,15,37,56
-Noble,520307,State House,35,MIKE WATERS,REP,0,1,14,15
-Osage,570206,State House,35,DILLON TRAVIS,REP,0,0,4,4
-Osage,570206,State House,35,MIKE WATERS,REP,0,0,0,0
-Osage,570305,State House,35,DILLON TRAVIS,REP,0,1,32,33
-Osage,570305,State House,35,MIKE WATERS,REP,1,0,6,7
-Osage,570306,State House,35,DILLON TRAVIS,REP,0,0,22,22
-Osage,570306,State House,35,MIKE WATERS,REP,0,1,6,7
-Osage,570307,State House,35,DILLON TRAVIS,REP,3,0,39,42
-Osage,570307,State House,35,MIKE WATERS,REP,0,0,5,5
-Pawnee,590104,State House,35,DILLON TRAVIS,REP,0,13,102,115
-Pawnee,590104,State House,35,MIKE WATERS,REP,0,14,50,64
-Pawnee,590111,State House,35,DILLON TRAVIS,REP,0,0,59,59
-Pawnee,590111,State House,35,MIKE WATERS,REP,0,0,3,3
-Pawnee,590112,State House,35,DILLON TRAVIS,REP,0,1,40,41
-Pawnee,590112,State House,35,MIKE WATERS,REP,0,0,3,3
-Pawnee,590118,State House,35,DILLON TRAVIS,REP,0,1,106,107
-Pawnee,590118,State House,35,MIKE WATERS,REP,1,2,22,25
-Pawnee,590202,State House,35,DILLON TRAVIS,REP,1,20,101,122
-Pawnee,590202,State House,35,MIKE WATERS,REP,4,19,93,116
-Pawnee,590215,State House,35,DILLON TRAVIS,REP,0,2,17,19
-Pawnee,590215,State House,35,MIKE WATERS,REP,0,3,5,8
-Pawnee,590217,State House,35,DILLON TRAVIS,REP,0,2,97,99
-Pawnee,590217,State House,35,MIKE WATERS,REP,0,4,7,11
-Pawnee,590307,State House,35,DILLON TRAVIS,REP,1,0,101,102
-Pawnee,590307,State House,35,MIKE WATERS,REP,1,2,10,13
-Pawnee,590309,State House,35,DILLON TRAVIS,REP,0,0,27,27
-Pawnee,590309,State House,35,MIKE WATERS,REP,0,0,9,9
-Pawnee,590314,State House,35,DILLON TRAVIS,REP,0,0,87,87
-Pawnee,590314,State House,35,MIKE WATERS,REP,0,2,12,14
-Payne,600005,State House,35,DILLON TRAVIS,REP,1,2,17,20
-Payne,600005,State House,35,MIKE WATERS,REP,3,1,5,9
-Payne,600406,State House,35,DILLON TRAVIS,REP,0,0,63,63
-Payne,600406,State House,35,MIKE WATERS,REP,0,2,12,14
-Payne,600407,State House,35,DILLON TRAVIS,REP,0,4,51,55
-Payne,600407,State House,35,MIKE WATERS,REP,0,1,9,10
+Creek,190311,State House (Unexpired Term),35,DILLON TRAVIS,REP,0,0,79,79
+Creek,190311,State House (Unexpired Term),35,MIKE WATERS,REP,0,0,22,22
+Creek,190405,State House (Unexpired Term),35,DILLON TRAVIS,REP,0,3,74,77
+Creek,190405,State House (Unexpired Term),35,MIKE WATERS,REP,0,0,8,8
+Creek,190406,State House (Unexpired Term),35,DILLON TRAVIS,REP,0,0,58,58
+Creek,190406,State House (Unexpired Term),35,MIKE WATERS,REP,0,0,4,4
+Noble,520101,State House (Unexpired Term),35,DILLON TRAVIS,REP,0,10,60,70
+Noble,520101,State House (Unexpired Term),35,MIKE WATERS,REP,0,1,9,10
+Noble,520105,State House (Unexpired Term),35,DILLON TRAVIS,REP,0,0,11,11
+Noble,520105,State House (Unexpired Term),35,MIKE WATERS,REP,0,0,1,1
+Noble,520201,State House (Unexpired Term),35,DILLON TRAVIS,REP,0,6,23,29
+Noble,520201,State House (Unexpired Term),35,MIKE WATERS,REP,0,1,3,4
+Noble,520203,State House (Unexpired Term),35,DILLON TRAVIS,REP,1,8,30,39
+Noble,520203,State House (Unexpired Term),35,MIKE WATERS,REP,0,2,7,9
+Noble,520305,State House (Unexpired Term),35,DILLON TRAVIS,REP,0,2,79,81
+Noble,520305,State House (Unexpired Term),35,MIKE WATERS,REP,2,1,27,30
+Noble,520307,State House (Unexpired Term),35,DILLON TRAVIS,REP,4,15,37,56
+Noble,520307,State House (Unexpired Term),35,MIKE WATERS,REP,0,1,14,15
+Osage,570206,State House (Unexpired Term),35,DILLON TRAVIS,REP,0,0,4,4
+Osage,570206,State House (Unexpired Term),35,MIKE WATERS,REP,0,0,0,0
+Osage,570305,State House (Unexpired Term),35,DILLON TRAVIS,REP,0,1,32,33
+Osage,570305,State House (Unexpired Term),35,MIKE WATERS,REP,1,0,6,7
+Osage,570306,State House (Unexpired Term),35,DILLON TRAVIS,REP,0,0,22,22
+Osage,570306,State House (Unexpired Term),35,MIKE WATERS,REP,0,1,6,7
+Osage,570307,State House (Unexpired Term),35,DILLON TRAVIS,REP,3,0,39,42
+Osage,570307,State House (Unexpired Term),35,MIKE WATERS,REP,0,0,5,5
+Pawnee,590104,State House (Unexpired Term),35,DILLON TRAVIS,REP,0,13,102,115
+Pawnee,590104,State House (Unexpired Term),35,MIKE WATERS,REP,0,14,50,64
+Pawnee,590111,State House (Unexpired Term),35,DILLON TRAVIS,REP,0,0,59,59
+Pawnee,590111,State House (Unexpired Term),35,MIKE WATERS,REP,0,0,3,3
+Pawnee,590112,State House (Unexpired Term),35,DILLON TRAVIS,REP,0,1,40,41
+Pawnee,590112,State House (Unexpired Term),35,MIKE WATERS,REP,0,0,3,3
+Pawnee,590118,State House (Unexpired Term),35,DILLON TRAVIS,REP,0,1,106,107
+Pawnee,590118,State House (Unexpired Term),35,MIKE WATERS,REP,1,2,22,25
+Pawnee,590202,State House (Unexpired Term),35,DILLON TRAVIS,REP,1,20,101,122
+Pawnee,590202,State House (Unexpired Term),35,MIKE WATERS,REP,4,19,93,116
+Pawnee,590215,State House (Unexpired Term),35,DILLON TRAVIS,REP,0,2,17,19
+Pawnee,590215,State House (Unexpired Term),35,MIKE WATERS,REP,0,3,5,8
+Pawnee,590217,State House (Unexpired Term),35,DILLON TRAVIS,REP,0,2,97,99
+Pawnee,590217,State House (Unexpired Term),35,MIKE WATERS,REP,0,4,7,11
+Pawnee,590307,State House (Unexpired Term),35,DILLON TRAVIS,REP,1,0,101,102
+Pawnee,590307,State House (Unexpired Term),35,MIKE WATERS,REP,1,2,10,13
+Pawnee,590309,State House (Unexpired Term),35,DILLON TRAVIS,REP,0,0,27,27
+Pawnee,590309,State House (Unexpired Term),35,MIKE WATERS,REP,0,0,9,9
+Pawnee,590314,State House (Unexpired Term),35,DILLON TRAVIS,REP,0,0,87,87
+Pawnee,590314,State House (Unexpired Term),35,MIKE WATERS,REP,0,2,12,14
+Payne,600005,State House (Unexpired Term),35,DILLON TRAVIS,REP,1,2,17,20
+Payne,600005,State House (Unexpired Term),35,MIKE WATERS,REP,3,1,5,9
+Payne,600406,State House (Unexpired Term),35,DILLON TRAVIS,REP,0,0,63,63
+Payne,600406,State House (Unexpired Term),35,MIKE WATERS,REP,0,2,12,14
+Payne,600407,State House (Unexpired Term),35,DILLON TRAVIS,REP,0,4,51,55
+Payne,600407,State House (Unexpired Term),35,MIKE WATERS,REP,0,1,9,10

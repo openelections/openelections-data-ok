@@ -1,11 +1,11 @@
 county,office,district,candidate,party,absentee_mail,early_voting,election_day,votes
-CREEK,State House,35,DILLON TRAVIS,REP,0,3,211,214
-CREEK,State House,35,MIKE WATERS,REP,0,0,34,34
-NOBLE,State House,35,DILLON TRAVIS,REP,5,41,240,286
-NOBLE,State House,35,MIKE WATERS,REP,2,6,61,69
-OSAGE,State House,35,DILLON TRAVIS,REP,3,1,97,101
-OSAGE,State House,35,MIKE WATERS,REP,1,1,17,19
-PAWNEE,State House,35,DILLON TRAVIS,REP,2,39,737,778
-PAWNEE,State House,35,MIKE WATERS,REP,6,46,214,266
-PAYNE,State House,35,DILLON TRAVIS,REP,1,6,131,138
-PAYNE,State House,35,MIKE WATERS,REP,3,4,26,33
+CREEK,State House (Unexpired Term),35,DILLON TRAVIS,REP,0,3,211,214
+CREEK,State House (Unexpired Term),35,MIKE WATERS,REP,0,0,34,34
+NOBLE,State House (Unexpired Term),35,DILLON TRAVIS,REP,5,41,240,286
+NOBLE,State House (Unexpired Term),35,MIKE WATERS,REP,2,6,61,69
+OSAGE,State House (Unexpired Term),35,DILLON TRAVIS,REP,3,1,97,101
+OSAGE,State House (Unexpired Term),35,MIKE WATERS,REP,1,1,17,19
+PAWNEE,State House (Unexpired Term),35,DILLON TRAVIS,REP,2,39,737,778
+PAWNEE,State House (Unexpired Term),35,MIKE WATERS,REP,6,46,214,266
+PAYNE,State House (Unexpired Term),35,DILLON TRAVIS,REP,1,6,131,138
+PAYNE,State House (Unexpired Term),35,MIKE WATERS,REP,3,4,26,33
