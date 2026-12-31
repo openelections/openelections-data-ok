@@ -13090,9 +13090,9 @@ Oklahoma,U.S. Senate,Sean Braddy,IND,550009,0,0,17,17,
 Oklahoma,U.S. House,Steve Russell,REP,550009,0,0,465,465,05
 Oklahoma,U.S. House,Zachary Knight,LIB,550009,0,0,44,44,05
 Oklahoma,U.S. House,Al Mcaffrey,DEM,550009,0,0,129,129,05
-Oklahoma,State House,Elise Hall,REP,550009,0,0,315,315,10
-Oklahoma,State House,Christina Wright,LIB,550009,0,0,34,34,10
-Oklahoma,State House,Donald Wentroth Jr.,DEM,550009,0,0,294,294,10
+Oklahoma,State House,Elise Hall,REP,550009,0,0,315,315,100
+Oklahoma,State House,Christina Wright,LIB,550009,0,0,34,34,100
+Oklahoma,State House,Donald Wentroth Jr.,DEM,550009,0,0,294,294,100
 Oklahoma,President,Donald Trump,REP,550010,0,0,322,322,
 Oklahoma,President,Gary Johnson,LIB,550010,0,0,61,61,
 Oklahoma,President,Hillary Clinton,DEM,550010,0,0,138,138,
@@ -13144,9 +13144,9 @@ Oklahoma,U.S. Senate,Sean Braddy,IND,550013,0,0,33,33,
 Oklahoma,U.S. House,Steve Russell,REP,550013,0,0,492,492,05
 Oklahoma,U.S. House,Zachary Knight,LIB,550013,0,0,77,77,05
 Oklahoma,U.S. House,Al Mcaffrey,DEM,550013,0,0,220,220,05
-Oklahoma,State House,Elise Hall,REP,550013,0,0,426,426,10
-Oklahoma,State House,Christina Wright,LIB,550013,0,0,69,69,10
-Oklahoma,State House,Donald Wentroth Jr.,DEM,550013,0,0,303,303,10
+Oklahoma,State House,Elise Hall,REP,550013,0,0,426,426,100
+Oklahoma,State House,Christina Wright,LIB,550013,0,0,69,69,100
+Oklahoma,State House,Donald Wentroth Jr.,DEM,550013,0,0,303,303,100
 Oklahoma,President,Donald Trump,REP,550014,0,0,427,427,
 Oklahoma,President,Gary Johnson,LIB,550014,0,0,55,55,
 Oklahoma,President,Hillary Clinton,DEM,550014,0,0,285,285,
@@ -13245,8 +13245,8 @@ Oklahoma,U.S. Senate,Sean Braddy,IND,550021,0,0,34,34,
 Oklahoma,U.S. House,Steve Russell,REP,550021,0,0,1087,1087,05
 Oklahoma,U.S. House,Zachary Knight,LIB,550021,0,0,97,97,05
 Oklahoma,U.S. House,Al Mcaffrey,DEM,550021,0,0,272,272,05
-Oklahoma,State House,Tess Teague,REP,550021,0,0,1046,1046,10
-Oklahoma,State House,Cheryl Hessman,DEM,550021,0,0,409,409,10
+Oklahoma,State House,Tess Teague,REP,550021,0,0,1046,1046,101
+Oklahoma,State House,Cheryl Hessman,DEM,550021,0,0,409,409,101
 Oklahoma,President,Donald Trump,REP,550022,0,0,584,584,
 Oklahoma,President,Gary Johnson,LIB,550022,0,0,48,48,
 Oklahoma,President,Hillary Clinton,DEM,550022,0,0,162,162,
@@ -13258,8 +13258,8 @@ Oklahoma,U.S. Senate,Sean Braddy,IND,550022,0,0,20,20,
 Oklahoma,U.S. House,Tom Cole,REP,550022,0,0,604,604,04
 Oklahoma,U.S. House,Sevier White,LIB,550022,0,0,44,44,04
 Oklahoma,U.S. House,Christina Owen,DEM,550022,0,0,143,143,04
-Oklahoma,State House,Tess Teague,REP,550022,0,0,562,562,10
-Oklahoma,State House,Cheryl Hessman,DEM,550022,0,0,216,216,10
+Oklahoma,State House,Tess Teague,REP,550022,0,0,562,562,101
+Oklahoma,State House,Cheryl Hessman,DEM,550022,0,0,216,216,101
 Oklahoma,President,Donald Trump,REP,550023,0,0,830,830,
 Oklahoma,President,Gary Johnson,LIB,550023,0,0,93,93,
 Oklahoma,President,Hillary Clinton,DEM,550023,0,0,228,228,
@@ -13271,8 +13271,8 @@ Oklahoma,U.S. Senate,Sean Braddy,IND,550023,0,0,37,37,
 Oklahoma,U.S. House,Tom Cole,REP,550023,0,0,866,866,04
 Oklahoma,U.S. House,Sevier White,LIB,550023,0,0,60,60,04
 Oklahoma,U.S. House,Christina Owen,DEM,550023,0,0,217,217,04
-Oklahoma,State House,Tess Teague,REP,550023,0,0,776,776,10
-Oklahoma,State House,Cheryl Hessman,DEM,550023,0,0,362,362,10
+Oklahoma,State House,Tess Teague,REP,550023,0,0,776,776,101
+Oklahoma,State House,Cheryl Hessman,DEM,550023,0,0,362,362,101
 Oklahoma,President,Donald Trump,REP,550024,0,0,62,62,
 Oklahoma,President,Gary Johnson,LIB,550024,0,0,3,3,
 Oklahoma,President,Hillary Clinton,DEM,550024,0,0,15,15,
@@ -13308,8 +13308,8 @@ Oklahoma,U.S. Senate,Sean Braddy,IND,550026,0,0,21,21,
 Oklahoma,U.S. House,Tom Cole,REP,550026,0,0,531,531,04
 Oklahoma,U.S. House,Sevier White,LIB,550026,0,0,44,44,04
 Oklahoma,U.S. House,Christina Owen,DEM,550026,0,0,121,121,04
-Oklahoma,State House,Tess Teague,REP,550026,0,0,503,503,10
-Oklahoma,State House,Cheryl Hessman,DEM,550026,0,0,180,180,10
+Oklahoma,State House,Tess Teague,REP,550026,0,0,503,503,101
+Oklahoma,State House,Cheryl Hessman,DEM,550026,0,0,180,180,101
 Oklahoma,President,Donald Trump,REP,550027,0,0,123,123,
 Oklahoma,President,Gary Johnson,LIB,550027,0,0,8,8,
 Oklahoma,President,Hillary Clinton,DEM,550027,0,0,40,40,
@@ -13321,8 +13321,8 @@ Oklahoma,U.S. Senate,Sean Braddy,IND,550027,0,0,9,9,
 Oklahoma,U.S. House,Tom Cole,REP,550027,0,0,121,121,04
 Oklahoma,U.S. House,Sevier White,LIB,550027,0,0,10,10,04
 Oklahoma,U.S. House,Christina Owen,DEM,550027,0,0,38,38,04
-Oklahoma,State House,Tess Teague,REP,550027,0,0,120,120,10
-Oklahoma,State House,Cheryl Hessman,DEM,550027,0,0,48,48,10
+Oklahoma,State House,Tess Teague,REP,550027,0,0,120,120,101
+Oklahoma,State House,Cheryl Hessman,DEM,550027,0,0,48,48,101
 Oklahoma,President,Donald Trump,REP,550028,0,0,376,376,
 Oklahoma,President,Gary Johnson,LIB,550028,0,0,58,58,
 Oklahoma,President,Hillary Clinton,DEM,550028,0,0,503,503,
@@ -13915,8 +13915,8 @@ Oklahoma,U.S. Senate,Sean Braddy,IND,550067,0,0,31,31,
 Oklahoma,U.S. House,Steve Russell,REP,550067,0,0,918,918,05
 Oklahoma,U.S. House,Zachary Knight,LIB,550067,0,0,87,87,05
 Oklahoma,U.S. House,Al Mcaffrey,DEM,550067,0,0,218,218,05
-Oklahoma,State House,Tess Teague,REP,550067,0,0,884,884,10
-Oklahoma,State House,Cheryl Hessman,DEM,550067,0,0,330,330,10
+Oklahoma,State House,Tess Teague,REP,550067,0,0,884,884,101
+Oklahoma,State House,Cheryl Hessman,DEM,550067,0,0,330,330,101
 Oklahoma,President,Donald Trump,REP,550068,0,0,687,687,
 Oklahoma,President,Gary Johnson,LIB,550068,0,0,34,34,
 Oklahoma,President,Hillary Clinton,DEM,550068,0,0,134,134,
@@ -14176,8 +14176,8 @@ Oklahoma,U.S. Senate,Sean Braddy,IND,550088,0,0,8,8,
 Oklahoma,U.S. House,Tom Cole,REP,550088,0,0,130,130,04
 Oklahoma,U.S. House,Sevier White,LIB,550088,0,0,14,14,04
 Oklahoma,U.S. House,Christina Owen,DEM,550088,0,0,224,224,04
-Oklahoma,State House,Tess Teague,REP,550088,0,0,108,108,10
-Oklahoma,State House,Cheryl Hessman,DEM,550088,0,0,251,251,10
+Oklahoma,State House,Tess Teague,REP,550088,0,0,108,108,101
+Oklahoma,State House,Cheryl Hessman,DEM,550088,0,0,251,251,101
 Oklahoma,President,Donald Trump,REP,550089,0,0,207,207,
 Oklahoma,President,Gary Johnson,LIB,550089,0,0,31,31,
 Oklahoma,President,Hillary Clinton,DEM,550089,0,0,481,481,
@@ -14202,8 +14202,8 @@ Oklahoma,U.S. Senate,Sean Braddy,IND,550090,0,0,1,1,
 Oklahoma,U.S. House,Steve Russell,REP,550090,0,0,44,44,05
 Oklahoma,U.S. House,Zachary Knight,LIB,550090,0,0,11,11,05
 Oklahoma,U.S. House,Al Mcaffrey,DEM,550090,0,0,86,86,05
-Oklahoma,State House,Tess Teague,REP,550090,0,0,43,43,10
-Oklahoma,State House,Cheryl Hessman,DEM,550090,0,0,98,98,10
+Oklahoma,State House,Tess Teague,REP,550090,0,0,43,43,101
+Oklahoma,State House,Cheryl Hessman,DEM,550090,0,0,98,98,101
 Oklahoma,President,Donald Trump,REP,550091,0,0,84,84,
 Oklahoma,President,Gary Johnson,LIB,550091,0,0,12,12,
 Oklahoma,President,Hillary Clinton,DEM,550091,0,0,98,98,
@@ -14215,8 +14215,8 @@ Oklahoma,U.S. Senate,Sean Braddy,IND,550091,0,0,6,6,
 Oklahoma,U.S. House,Tom Cole,REP,550091,0,0,80,80,04
 Oklahoma,U.S. House,Sevier White,LIB,550091,0,0,15,15,04
 Oklahoma,U.S. House,Christina Owen,DEM,550091,0,0,93,93,04
-Oklahoma,State House,Tess Teague,REP,550091,0,0,77,77,10
-Oklahoma,State House,Cheryl Hessman,DEM,550091,0,0,107,107,10
+Oklahoma,State House,Tess Teague,REP,550091,0,0,77,77,101
+Oklahoma,State House,Cheryl Hessman,DEM,550091,0,0,107,107,101
 Oklahoma,President,Donald Trump,REP,550092,0,0,658,658,
 Oklahoma,President,Gary Johnson,LIB,550092,0,0,92,92,
 Oklahoma,President,Hillary Clinton,DEM,550092,0,0,603,603,
@@ -14228,8 +14228,8 @@ Oklahoma,U.S. Senate,Sean Braddy,IND,550092,0,0,48,48,
 Oklahoma,U.S. House,Tom Cole,REP,550092,0,0,697,697,04
 Oklahoma,U.S. House,Sevier White,LIB,550092,0,0,61,61,04
 Oklahoma,U.S. House,Christina Owen,DEM,550092,0,0,588,588,04
-Oklahoma,State House,Tess Teague,REP,550092,0,0,673,673,10
-Oklahoma,State House,Cheryl Hessman,DEM,550092,0,0,654,654,10
+Oklahoma,State House,Tess Teague,REP,550092,0,0,673,673,101
+Oklahoma,State House,Cheryl Hessman,DEM,550092,0,0,654,654,101
 Oklahoma,President,Donald Trump,REP,550093,0,0,463,463,
 Oklahoma,President,Gary Johnson,LIB,550093,0,0,46,46,
 Oklahoma,President,Hillary Clinton,DEM,550093,0,0,187,187,
@@ -14241,8 +14241,8 @@ Oklahoma,U.S. Senate,Sean Braddy,IND,550093,0,0,15,15,
 Oklahoma,U.S. House,Tom Cole,REP,550093,0,0,528,528,04
 Oklahoma,U.S. House,Sevier White,LIB,550093,0,0,20,20,04
 Oklahoma,U.S. House,Christina Owen,DEM,550093,0,0,157,157,04
-Oklahoma,State House,Tess Teague,REP,550093,0,0,471,471,10
-Oklahoma,State House,Cheryl Hessman,DEM,550093,0,0,224,224,10
+Oklahoma,State House,Tess Teague,REP,550093,0,0,471,471,101
+Oklahoma,State House,Cheryl Hessman,DEM,550093,0,0,224,224,101
 Oklahoma,President,Donald Trump,REP,550094,0,0,738,738,
 Oklahoma,President,Gary Johnson,LIB,550094,0,0,83,83,
 Oklahoma,President,Hillary Clinton,DEM,550094,0,0,321,321,
@@ -14254,8 +14254,8 @@ Oklahoma,U.S. Senate,Sean Braddy,IND,550094,0,0,27,27,
 Oklahoma,U.S. House,Tom Cole,REP,550094,0,0,802,802,04
 Oklahoma,U.S. House,Sevier White,LIB,550094,0,0,51,51,04
 Oklahoma,U.S. House,Christina Owen,DEM,550094,0,0,288,288,04
-Oklahoma,State House,Tess Teague,REP,550094,0,0,735,735,10
-Oklahoma,State House,Cheryl Hessman,DEM,550094,0,0,387,387,10
+Oklahoma,State House,Tess Teague,REP,550094,0,0,735,735,101
+Oklahoma,State House,Cheryl Hessman,DEM,550094,0,0,387,387,101
 Oklahoma,President,Donald Trump,REP,550095,0,0,514,514,
 Oklahoma,President,Gary Johnson,LIB,550095,0,0,59,59,
 Oklahoma,President,Hillary Clinton,DEM,550095,0,0,249,249,
@@ -14267,8 +14267,8 @@ Oklahoma,U.S. Senate,Sean Braddy,IND,550095,0,0,27,27,
 Oklahoma,U.S. House,Tom Cole,REP,550095,0,0,566,566,04
 Oklahoma,U.S. House,Sevier White,LIB,550095,0,0,39,39,04
 Oklahoma,U.S. House,Christina Owen,DEM,550095,0,0,216,216,04
-Oklahoma,State House,Tess Teague,REP,550095,0,0,512,512,10
-Oklahoma,State House,Cheryl Hessman,DEM,550095,0,0,291,291,10
+Oklahoma,State House,Tess Teague,REP,550095,0,0,512,512,101
+Oklahoma,State House,Cheryl Hessman,DEM,550095,0,0,291,291,101
 Oklahoma,President,Donald Trump,REP,550096,0,0,669,669,
 Oklahoma,President,Gary Johnson,LIB,550096,0,0,84,84,
 Oklahoma,President,Hillary Clinton,DEM,550096,0,0,438,438,
@@ -14280,8 +14280,8 @@ Oklahoma,U.S. Senate,Sean Braddy,IND,550096,0,0,39,39,
 Oklahoma,U.S. House,Tom Cole,REP,550096,0,0,739,739,04
 Oklahoma,U.S. House,Sevier White,LIB,550096,0,0,63,63,04
 Oklahoma,U.S. House,Christina Owen,DEM,550096,0,0,384,384,04
-Oklahoma,State House,Tess Teague,REP,550096,0,0,713,713,10
-Oklahoma,State House,Cheryl Hessman,DEM,550096,0,0,459,459,10
+Oklahoma,State House,Tess Teague,REP,550096,0,0,713,713,101
+Oklahoma,State House,Cheryl Hessman,DEM,550096,0,0,459,459,101
 Oklahoma,President,Donald Trump,REP,550097,0,0,464,464,
 Oklahoma,President,Gary Johnson,LIB,550097,0,0,44,44,
 Oklahoma,President,Hillary Clinton,DEM,550097,0,0,250,250,
@@ -14293,8 +14293,8 @@ Oklahoma,U.S. Senate,Sean Braddy,IND,550097,0,0,24,24,
 Oklahoma,U.S. House,Tom Cole,REP,550097,0,0,502,502,04
 Oklahoma,U.S. House,Sevier White,LIB,550097,0,0,31,31,04
 Oklahoma,U.S. House,Christina Owen,DEM,550097,0,0,225,225,04
-Oklahoma,State House,Tess Teague,REP,550097,0,0,449,449,10
-Oklahoma,State House,Cheryl Hessman,DEM,550097,0,0,294,294,10
+Oklahoma,State House,Tess Teague,REP,550097,0,0,449,449,101
+Oklahoma,State House,Cheryl Hessman,DEM,550097,0,0,294,294,101
 Oklahoma,President,Donald Trump,REP,550098,0,0,1072,1072,
 Oklahoma,President,Gary Johnson,LIB,550098,0,0,105,105,
 Oklahoma,President,Hillary Clinton,DEM,550098,0,0,332,332,
@@ -14306,8 +14306,8 @@ Oklahoma,U.S. Senate,Sean Braddy,IND,550098,0,0,42,42,
 Oklahoma,U.S. House,Tom Cole,REP,550098,0,0,1124,1124,04
 Oklahoma,U.S. House,Sevier White,LIB,550098,0,0,79,79,04
 Oklahoma,U.S. House,Christina Owen,DEM,550098,0,0,307,307,04
-Oklahoma,State House,Tess Teague,REP,550098,0,0,1037,1037,10
-Oklahoma,State House,Cheryl Hessman,DEM,550098,0,0,452,452,10
+Oklahoma,State House,Tess Teague,REP,550098,0,0,1037,1037,101
+Oklahoma,State House,Cheryl Hessman,DEM,550098,0,0,452,452,101
 Oklahoma,President,Donald Trump,REP,550099,0,0,514,514,
 Oklahoma,President,Gary Johnson,LIB,550099,0,0,68,68,
 Oklahoma,President,Hillary Clinton,DEM,550099,0,0,352,352,
@@ -15027,9 +15027,9 @@ Oklahoma,U.S. House,Al Mcaffrey,DEM,550150,0,0,490,490,05
 Oklahoma,State Senate,Greg Treat,REP,550150,0,0,774,774,47
 Oklahoma,State Senate,Judy Mullen Hopper,DEM,550150,0,0,620,620,47
 Oklahoma,State Senate,Steven Weber,IND,550150,0,0,86,86,47
-Oklahoma,State House,Elise Hall,REP,550150,0,0,798,798,10
-Oklahoma,State House,Christina Wright,LIB,550150,0,0,97,97,10
-Oklahoma,State House,Donald Wentroth Jr.,DEM,550150,0,0,595,595,10
+Oklahoma,State House,Elise Hall,REP,550150,0,0,798,798,100
+Oklahoma,State House,Christina Wright,LIB,550150,0,0,97,97,100
+Oklahoma,State House,Donald Wentroth Jr.,DEM,550150,0,0,595,595,100
 Oklahoma,President,Donald Trump,REP,550151,0,0,866,866,
 Oklahoma,President,Gary Johnson,LIB,550151,0,0,115,115,
 Oklahoma,President,Hillary Clinton,DEM,550151,0,0,574,574,
@@ -15044,9 +15044,9 @@ Oklahoma,U.S. House,Al Mcaffrey,DEM,550151,0,0,502,502,05
 Oklahoma,State Senate,Greg Treat,REP,550151,0,0,824,824,47
 Oklahoma,State Senate,Judy Mullen Hopper,DEM,550151,0,0,619,619,47
 Oklahoma,State Senate,Steven Weber,IND,550151,0,0,97,97,47
-Oklahoma,State House,Elise Hall,REP,550151,0,0,872,872,10
-Oklahoma,State House,Christina Wright,LIB,550151,0,0,106,106,10
-Oklahoma,State House,Donald Wentroth Jr.,DEM,550151,0,0,556,556,10
+Oklahoma,State House,Elise Hall,REP,550151,0,0,872,872,100
+Oklahoma,State House,Christina Wright,LIB,550151,0,0,106,106,100
+Oklahoma,State House,Donald Wentroth Jr.,DEM,550151,0,0,556,556,100
 Oklahoma,President,Donald Trump,REP,550152,0,0,833,833,
 Oklahoma,President,Gary Johnson,LIB,550152,0,0,116,116,
 Oklahoma,President,Hillary Clinton,DEM,550152,0,0,552,552,
@@ -15061,9 +15061,9 @@ Oklahoma,U.S. House,Al Mcaffrey,DEM,550152,0,0,508,508,05
 Oklahoma,State Senate,Greg Treat,REP,550152,0,0,767,767,47
 Oklahoma,State Senate,Judy Mullen Hopper,DEM,550152,0,0,644,644,47
 Oklahoma,State Senate,Steven Weber,IND,550152,0,0,76,76,47
-Oklahoma,State House,Elise Hall,REP,550152,0,0,827,827,10
-Oklahoma,State House,Christina Wright,LIB,550152,0,0,82,82,10
-Oklahoma,State House,Donald Wentroth Jr.,DEM,550152,0,0,578,578,10
+Oklahoma,State House,Elise Hall,REP,550152,0,0,827,827,100
+Oklahoma,State House,Christina Wright,LIB,550152,0,0,82,82,100
+Oklahoma,State House,Donald Wentroth Jr.,DEM,550152,0,0,578,578,100
 Oklahoma,President,Donald Trump,REP,550153,0,0,797,797,
 Oklahoma,President,Gary Johnson,LIB,550153,0,0,106,106,
 Oklahoma,President,Hillary Clinton,DEM,550153,0,0,541,541,
@@ -15078,9 +15078,9 @@ Oklahoma,U.S. House,Al Mcaffrey,DEM,550153,0,0,486,486,05
 Oklahoma,State Senate,Greg Treat,REP,550153,0,0,706,706,47
 Oklahoma,State Senate,Judy Mullen Hopper,DEM,550153,0,0,610,610,47
 Oklahoma,State Senate,Steven Weber,IND,550153,0,0,95,95,47
-Oklahoma,State House,Elise Hall,REP,550153,0,0,793,793,10
-Oklahoma,State House,Christina Wright,LIB,550153,0,0,95,95,10
-Oklahoma,State House,Donald Wentroth Jr.,DEM,550153,0,0,540,540,10
+Oklahoma,State House,Elise Hall,REP,550153,0,0,793,793,100
+Oklahoma,State House,Christina Wright,LIB,550153,0,0,95,95,100
+Oklahoma,State House,Donald Wentroth Jr.,DEM,550153,0,0,540,540,100
 Oklahoma,President,Donald Trump,REP,550154,0,0,898,898,
 Oklahoma,President,Gary Johnson,LIB,550154,0,0,94,94,
 Oklahoma,President,Hillary Clinton,DEM,550154,0,0,613,613,
@@ -15134,9 +15134,9 @@ Oklahoma,U.S. Senate,Sean Braddy,IND,550157,0,0,4,4,
 Oklahoma,U.S. House,Steve Russell,REP,550157,0,0,22,22,05
 Oklahoma,U.S. House,Zachary Knight,LIB,550157,0,0,7,7,05
 Oklahoma,U.S. House,Al Mcaffrey,DEM,550157,0,0,32,32,05
-Oklahoma,State House,Elise Hall,REP,550157,0,0,24,24,10
-Oklahoma,State House,Christina Wright,LIB,550157,0,0,6,6,10
-Oklahoma,State House,Donald Wentroth Jr.,DEM,550157,0,0,31,31,10
+Oklahoma,State House,Elise Hall,REP,550157,0,0,24,24,100
+Oklahoma,State House,Christina Wright,LIB,550157,0,0,6,6,100
+Oklahoma,State House,Donald Wentroth Jr.,DEM,550157,0,0,31,31,100
 Oklahoma,President,Donald Trump,REP,550158,0,0,579,579,
 Oklahoma,President,Gary Johnson,LIB,550158,0,0,103,103,
 Oklahoma,President,Hillary Clinton,DEM,550158,0,0,501,501,
@@ -15151,9 +15151,9 @@ Oklahoma,U.S. House,Al Mcaffrey,DEM,550158,0,0,483,483,05
 Oklahoma,State Senate,Greg Treat,REP,550158,0,0,545,545,47
 Oklahoma,State Senate,Judy Mullen Hopper,DEM,550158,0,0,544,544,47
 Oklahoma,State Senate,Steven Weber,IND,550158,0,0,70,70,47
-Oklahoma,State House,Elise Hall,REP,550158,0,0,557,557,10
-Oklahoma,State House,Christina Wright,LIB,550158,0,0,71,71,10
-Oklahoma,State House,Donald Wentroth Jr.,DEM,550158,0,0,548,548,10
+Oklahoma,State House,Elise Hall,REP,550158,0,0,557,557,100
+Oklahoma,State House,Christina Wright,LIB,550158,0,0,71,71,100
+Oklahoma,State House,Donald Wentroth Jr.,DEM,550158,0,0,548,548,100
 Oklahoma,President,Donald Trump,REP,550159,0,0,705,705,
 Oklahoma,President,Gary Johnson,LIB,550159,0,0,143,143,
 Oklahoma,President,Hillary Clinton,DEM,550159,0,0,589,589,
@@ -15168,9 +15168,9 @@ Oklahoma,U.S. House,Al Mcaffrey,DEM,550159,0,0,571,571,05
 Oklahoma,State Senate,Greg Treat,REP,550159,0,0,656,656,47
 Oklahoma,State Senate,Judy Mullen Hopper,DEM,550159,0,0,666,666,47
 Oklahoma,State Senate,Steven Weber,IND,550159,0,0,103,103,47
-Oklahoma,State House,Elise Hall,REP,550159,0,0,657,657,10
-Oklahoma,State House,Christina Wright,LIB,550159,0,0,85,85,10
-Oklahoma,State House,Donald Wentroth Jr.,DEM,550159,0,0,693,693,10
+Oklahoma,State House,Elise Hall,REP,550159,0,0,657,657,100
+Oklahoma,State House,Christina Wright,LIB,550159,0,0,85,85,100
+Oklahoma,State House,Donald Wentroth Jr.,DEM,550159,0,0,693,693,100
 Oklahoma,President,Donald Trump,REP,550160,0,0,775,775,
 Oklahoma,President,Gary Johnson,LIB,550160,0,0,56,56,
 Oklahoma,President,Hillary Clinton,DEM,550160,0,0,297,297,
@@ -15185,9 +15185,9 @@ Oklahoma,U.S. House,Al Mcaffrey,DEM,550160,0,0,244,244,05
 Oklahoma,State Senate,Greg Treat,REP,550160,0,0,727,727,47
 Oklahoma,State Senate,Judy Mullen Hopper,DEM,550160,0,0,337,337,47
 Oklahoma,State Senate,Steven Weber,IND,550160,0,0,48,48,47
-Oklahoma,State House,Elise Hall,REP,550160,0,0,647,647,10
-Oklahoma,State House,Christina Wright,LIB,550160,0,0,45,45,10
-Oklahoma,State House,Donald Wentroth Jr.,DEM,550160,0,0,425,425,10
+Oklahoma,State House,Elise Hall,REP,550160,0,0,647,647,100
+Oklahoma,State House,Christina Wright,LIB,550160,0,0,45,45,100
+Oklahoma,State House,Donald Wentroth Jr.,DEM,550160,0,0,425,425,100
 Oklahoma,President,Donald Trump,REP,550161,0,0,322,322,
 Oklahoma,President,Gary Johnson,LIB,550161,0,0,66,66,
 Oklahoma,President,Hillary Clinton,DEM,550161,0,0,501,501,
@@ -15199,9 +15199,9 @@ Oklahoma,U.S. Senate,Sean Braddy,IND,550161,0,0,47,47,
 Oklahoma,U.S. House,Steve Russell,REP,550161,0,0,335,335,05
 Oklahoma,U.S. House,Zachary Knight,LIB,550161,0,0,62,62,05
 Oklahoma,U.S. House,Al Mcaffrey,DEM,550161,0,0,478,478,05
-Oklahoma,State House,Elise Hall,REP,550161,0,0,307,307,10
-Oklahoma,State House,Christina Wright,LIB,550161,0,0,88,88,10
-Oklahoma,State House,Donald Wentroth Jr.,DEM,550161,0,0,477,477,10
+Oklahoma,State House,Elise Hall,REP,550161,0,0,307,307,100
+Oklahoma,State House,Christina Wright,LIB,550161,0,0,88,88,100
+Oklahoma,State House,Donald Wentroth Jr.,DEM,550161,0,0,477,477,100
 Oklahoma,President,Donald Trump,REP,550162,0,0,501,501,
 Oklahoma,President,Gary Johnson,LIB,550162,0,0,71,71,
 Oklahoma,President,Hillary Clinton,DEM,550162,0,0,286,286,
@@ -16347,8 +16347,8 @@ Oklahoma,U.S. Senate,Sean Braddy,IND,550253,0,0,10,10,
 Oklahoma,U.S. House,Steve Russell,REP,550253,0,0,371,371,05
 Oklahoma,U.S. House,Zachary Knight,LIB,550253,0,0,33,33,05
 Oklahoma,U.S. House,Al Mcaffrey,DEM,550253,0,0,59,59,05
-Oklahoma,State House,Tess Teague,REP,550253,0,0,343,343,10
-Oklahoma,State House,Cheryl Hessman,DEM,550253,0,0,110,110,10
+Oklahoma,State House,Tess Teague,REP,550253,0,0,343,343,101
+Oklahoma,State House,Cheryl Hessman,DEM,550253,0,0,110,110,101
 Oklahoma,President,Donald Trump,REP,550254,0,0,1025,1025,
 Oklahoma,President,Gary Johnson,LIB,550254,0,0,70,70,
 Oklahoma,President,Hillary Clinton,DEM,550254,0,0,277,277,
@@ -16360,8 +16360,8 @@ Oklahoma,U.S. Senate,Sean Braddy,IND,550254,0,0,29,29,
 Oklahoma,U.S. House,Steve Russell,REP,550254,0,0,1042,1042,05
 Oklahoma,U.S. House,Zachary Knight,LIB,550254,0,0,86,86,05
 Oklahoma,U.S. House,Al Mcaffrey,DEM,550254,0,0,245,245,05
-Oklahoma,State House,Tess Teague,REP,550254,0,0,1024,1024,10
-Oklahoma,State House,Cheryl Hessman,DEM,550254,0,0,340,340,10
+Oklahoma,State House,Tess Teague,REP,550254,0,0,1024,1024,101
+Oklahoma,State House,Cheryl Hessman,DEM,550254,0,0,340,340,101
 Oklahoma,President,Donald Trump,REP,550255,0,0,0,0,
 Oklahoma,President,Gary Johnson,LIB,550255,0,0,0,0,
 Oklahoma,President,Hillary Clinton,DEM,550255,0,0,0,0,
@@ -16456,11 +16456,11 @@ Oklahoma,State House,Tonni Canaday,REP,559999,428,225,0,653,97
 Oklahoma,State House,Jason Lowe,DEM,559999,734,1689,0,2423,97
 Oklahoma,State House,George Young,DEM,559999,574,1272,0,1846,99
 Oklahoma,State House,Marina Mangiaracina,IND,559999,144,161,1,306,99
-Oklahoma,State House,Elise Hall,REP,559999,1232,439,0,1671,10
-Oklahoma,State House,Christina Wright,LIB,559999,79,53,0,132,10
-Oklahoma,State House,Donald Wentroth Jr.,DEM,559999,821,504,0,1325,10
-Oklahoma,State House,Tess Teague,REP,559999,1036,303,0,1339,10
-Oklahoma,State House,Cheryl Hessman,DEM,559999,643,357,0,1000,10
+Oklahoma,State House,Elise Hall,REP,559999,1232,439,0,1671,100
+Oklahoma,State House,Christina Wright,LIB,559999,79,53,0,132,100
+Oklahoma,State House,Donald Wentroth Jr.,DEM,559999,821,504,0,1325,100
+Oklahoma,State House,Tess Teague,REP,559999,1036,303,0,1339,101
+Oklahoma,State House,Cheryl Hessman,DEM,559999,643,357,0,1000,101
 Okmulgee,President,Donald Trump,REP,560001,1,14,50,65,
 Okmulgee,President,Gary Johnson,LIB,560001,0,2,9,11,
 Okmulgee,President,Hillary Clinton,DEM,560001,3,24,130,157,
