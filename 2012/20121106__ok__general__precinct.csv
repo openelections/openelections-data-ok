@@ -6472,22 +6472,22 @@ Oklahoma,U.S. House,Tom Guild,DEM,550021,0,0,310,310,05
 Oklahoma,U.S. House,James Lankford,REP,550021,0,0,1003,1003,05
 Oklahoma,U.S. House,Pat Martin,IND,550021,0,0,31,31,05
 Oklahoma,U.S. House,Robert Murphy,IND,550021,0,0,30,30,05
-Oklahoma,State House,Stephen Covert,DEM,550021,0,0,342,342,10
-Oklahoma,State House,Gary Banz,REP,550021,0,0,1004,1004,10
+Oklahoma,State House,Stephen Covert,DEM,550021,0,0,342,342,101
+Oklahoma,State House,Gary Banz,REP,550021,0,0,1004,1004,101
 Oklahoma,President,Barack Obama,DEM,550022,0,0,187,187,
 Oklahoma,President,Mitt Romney,REP,550022,0,0,593,593,
 Oklahoma,U.S. House,Donna Marie Bebo,DEM,550022,0,0,138,138,04
 Oklahoma,U.S. House,Tom Cole,REP,550022,0,0,593,593,04
 Oklahoma,U.S. House,Rj Harris,IND,550022,0,0,40,40,04
-Oklahoma,State House,Stephen Covert,DEM,550022,0,0,201,201,10
-Oklahoma,State House,Gary Banz,REP,550022,0,0,554,554,10
+Oklahoma,State House,Stephen Covert,DEM,550022,0,0,201,201,101
+Oklahoma,State House,Gary Banz,REP,550022,0,0,554,554,101
 Oklahoma,President,Barack Obama,DEM,550023,0,0,266,266,
 Oklahoma,President,Mitt Romney,REP,550023,0,0,809,809,
 Oklahoma,U.S. House,Donna Marie Bebo,DEM,550023,0,0,202,202,04
 Oklahoma,U.S. House,Tom Cole,REP,550023,0,0,803,803,04
 Oklahoma,U.S. House,Rj Harris,IND,550023,0,0,53,53,04
-Oklahoma,State House,Stephen Covert,DEM,550023,0,0,246,246,10
-Oklahoma,State House,Gary Banz,REP,550023,0,0,812,812,10
+Oklahoma,State House,Stephen Covert,DEM,550023,0,0,246,246,101
+Oklahoma,State House,Gary Banz,REP,550023,0,0,812,812,101
 Oklahoma,President,Barack Obama,DEM,550024,0,0,19,19,
 Oklahoma,President,Mitt Romney,REP,550024,0,0,64,64,
 Oklahoma,U.S. House,Tom Guild,DEM,550024,0,0,11,11,05
@@ -6505,15 +6505,15 @@ Oklahoma,President,Mitt Romney,REP,550026,0,0,554,554,
 Oklahoma,U.S. House,Donna Marie Bebo,DEM,550026,0,0,136,136,04
 Oklahoma,U.S. House,Tom Cole,REP,550026,0,0,528,528,04
 Oklahoma,U.S. House,Rj Harris,IND,550026,0,0,39,39,04
-Oklahoma,State House,Stephen Covert,DEM,550026,0,0,179,179,10
-Oklahoma,State House,Gary Banz,REP,550026,0,0,519,519,10
+Oklahoma,State House,Stephen Covert,DEM,550026,0,0,179,179,101
+Oklahoma,State House,Gary Banz,REP,550026,0,0,519,519,101
 Oklahoma,President,Barack Obama,DEM,550027,0,0,56,56,
 Oklahoma,President,Mitt Romney,REP,550027,0,0,107,107,
 Oklahoma,U.S. House,Donna Marie Bebo,DEM,550027,0,0,46,46,04
 Oklahoma,U.S. House,Tom Cole,REP,550027,0,0,109,109,04
 Oklahoma,U.S. House,Rj Harris,IND,550027,0,0,7,7,04
-Oklahoma,State House,Stephen Covert,DEM,550027,0,0,60,60,10
-Oklahoma,State House,Gary Banz,REP,550027,0,0,101,101,10
+Oklahoma,State House,Stephen Covert,DEM,550027,0,0,60,60,101
+Oklahoma,State House,Gary Banz,REP,550027,0,0,101,101,101
 Oklahoma,President,Barack Obama,DEM,550028,0,0,560,560,
 Oklahoma,President,Mitt Romney,REP,550028,0,0,424,424,
 Oklahoma,U.S. House,Tom Guild,DEM,550028,0,0,544,544,05
@@ -6806,8 +6806,8 @@ Oklahoma,U.S. House,Tom Guild,DEM,550067,0,0,246,246,05
 Oklahoma,U.S. House,James Lankford,REP,550067,0,0,822,822,05
 Oklahoma,U.S. House,Pat Martin,IND,550067,0,0,20,20,05
 Oklahoma,U.S. House,Robert Murphy,IND,550067,0,0,18,18,05
-Oklahoma,State House,Stephen Covert,DEM,550067,0,0,308,308,10
-Oklahoma,State House,Gary Banz,REP,550067,0,0,778,778,10
+Oklahoma,State House,Stephen Covert,DEM,550067,0,0,308,308,101
+Oklahoma,State House,Gary Banz,REP,550067,0,0,778,778,101
 Oklahoma,President,Barack Obama,DEM,550068,0,0,134,134,
 Oklahoma,President,Mitt Romney,REP,550068,0,0,534,534,
 Oklahoma,U.S. House,Tom Guild,DEM,550068,0,0,119,119,05
@@ -6925,8 +6925,8 @@ Oklahoma,President,Mitt Romney,REP,550088,0,0,128,128,
 Oklahoma,U.S. House,Donna Marie Bebo,DEM,550088,0,0,246,246,04
 Oklahoma,U.S. House,Tom Cole,REP,550088,0,0,132,132,04
 Oklahoma,U.S. House,Rj Harris,IND,550088,0,0,19,19,04
-Oklahoma,State House,Stephen Covert,DEM,550088,0,0,261,261,10
-Oklahoma,State House,Gary Banz,REP,550088,0,0,133,133,10
+Oklahoma,State House,Stephen Covert,DEM,550088,0,0,261,261,101
+Oklahoma,State House,Gary Banz,REP,550088,0,0,133,133,101
 Oklahoma,President,Barack Obama,DEM,550089,0,0,557,557,
 Oklahoma,President,Mitt Romney,REP,550089,0,0,184,184,
 Oklahoma,U.S. House,Tom Guild,DEM,550089,0,0,522,522,05
@@ -6939,64 +6939,64 @@ Oklahoma,U.S. House,Tom Guild,DEM,550090,0,0,114,114,05
 Oklahoma,U.S. House,James Lankford,REP,550090,0,0,41,41,05
 Oklahoma,U.S. House,Pat Martin,IND,550090,0,0,7,7,05
 Oklahoma,U.S. House,Robert Murphy,IND,550090,0,0,3,3,05
-Oklahoma,State House,Stephen Covert,DEM,550090,0,0,121,121,10
-Oklahoma,State House,Gary Banz,REP,550090,0,0,43,43,10
+Oklahoma,State House,Stephen Covert,DEM,550090,0,0,121,121,101
+Oklahoma,State House,Gary Banz,REP,550090,0,0,43,43,101
 Oklahoma,President,Barack Obama,DEM,550091,0,0,118,118,
 Oklahoma,President,Mitt Romney,REP,550091,0,0,95,95,
 Oklahoma,U.S. House,Donna Marie Bebo,DEM,550091,0,0,106,106,04
 Oklahoma,U.S. House,Tom Cole,REP,550091,0,0,89,89,04
 Oklahoma,U.S. House,Rj Harris,IND,550091,0,0,15,15,04
-Oklahoma,State House,Stephen Covert,DEM,550091,0,0,123,123,10
-Oklahoma,State House,Gary Banz,REP,550091,0,0,85,85,10
+Oklahoma,State House,Stephen Covert,DEM,550091,0,0,123,123,101
+Oklahoma,State House,Gary Banz,REP,550091,0,0,85,85,101
 Oklahoma,President,Barack Obama,DEM,550092,0,0,735,735,
 Oklahoma,President,Mitt Romney,REP,550092,0,0,725,725,
 Oklahoma,U.S. House,Donna Marie Bebo,DEM,550092,0,0,643,643,04
 Oklahoma,U.S. House,Tom Cole,REP,550092,0,0,744,744,04
 Oklahoma,U.S. House,Rj Harris,IND,550092,0,0,65,65,04
-Oklahoma,State House,Stephen Covert,DEM,550092,0,0,720,720,10
-Oklahoma,State House,Gary Banz,REP,550092,0,0,714,714,10
+Oklahoma,State House,Stephen Covert,DEM,550092,0,0,720,720,101
+Oklahoma,State House,Gary Banz,REP,550092,0,0,714,714,101
 Oklahoma,President,Barack Obama,DEM,550093,0,0,179,179,
 Oklahoma,President,Mitt Romney,REP,550093,0,0,472,472,
 Oklahoma,U.S. House,Donna Marie Bebo,DEM,550093,0,0,148,148,04
 Oklahoma,U.S. House,Tom Cole,REP,550093,0,0,478,478,04
 Oklahoma,U.S. House,Rj Harris,IND,550093,0,0,20,20,04
-Oklahoma,State House,Stephen Covert,DEM,550093,0,0,165,165,10
-Oklahoma,State House,Gary Banz,REP,550093,0,0,472,472,10
+Oklahoma,State House,Stephen Covert,DEM,550093,0,0,165,165,101
+Oklahoma,State House,Gary Banz,REP,550093,0,0,472,472,101
 Oklahoma,President,Barack Obama,DEM,550094,0,0,344,344,
 Oklahoma,President,Mitt Romney,REP,550094,0,0,711,711,
 Oklahoma,U.S. House,Donna Marie Bebo,DEM,550094,0,0,266,266,04
 Oklahoma,U.S. House,Tom Cole,REP,550094,0,0,724,724,04
 Oklahoma,U.S. House,Rj Harris,IND,550094,0,0,58,58,04
-Oklahoma,State House,Stephen Covert,DEM,550094,0,0,324,324,10
-Oklahoma,State House,Gary Banz,REP,550094,0,0,716,716,10
+Oklahoma,State House,Stephen Covert,DEM,550094,0,0,324,324,101
+Oklahoma,State House,Gary Banz,REP,550094,0,0,716,716,101
 Oklahoma,President,Barack Obama,DEM,550095,0,0,248,248,
 Oklahoma,President,Mitt Romney,REP,550095,0,0,547,547,
 Oklahoma,U.S. House,Donna Marie Bebo,DEM,550095,0,0,199,199,04
 Oklahoma,U.S. House,Tom Cole,REP,550095,0,0,552,552,04
 Oklahoma,U.S. House,Rj Harris,IND,550095,0,0,33,33,04
-Oklahoma,State House,Stephen Covert,DEM,550095,0,0,221,221,10
-Oklahoma,State House,Gary Banz,REP,550095,0,0,555,555,10
+Oklahoma,State House,Stephen Covert,DEM,550095,0,0,221,221,101
+Oklahoma,State House,Gary Banz,REP,550095,0,0,555,555,101
 Oklahoma,President,Barack Obama,DEM,550096,0,0,432,432,
 Oklahoma,President,Mitt Romney,REP,550096,0,0,702,702,
 Oklahoma,U.S. House,Donna Marie Bebo,DEM,550096,0,0,350,350,04
 Oklahoma,U.S. House,Tom Cole,REP,550096,0,0,727,727,04
 Oklahoma,U.S. House,Rj Harris,IND,550096,0,0,48,48,04
-Oklahoma,State House,Stephen Covert,DEM,550096,0,0,419,419,10
-Oklahoma,State House,Gary Banz,REP,550096,0,0,698,698,10
+Oklahoma,State House,Stephen Covert,DEM,550096,0,0,419,419,101
+Oklahoma,State House,Gary Banz,REP,550096,0,0,698,698,101
 Oklahoma,President,Barack Obama,DEM,550097,0,0,246,246,
 Oklahoma,President,Mitt Romney,REP,550097,0,0,488,488,
 Oklahoma,U.S. House,Donna Marie Bebo,DEM,550097,0,0,183,183,04
 Oklahoma,U.S. House,Tom Cole,REP,550097,0,0,509,509,04
 Oklahoma,U.S. House,Rj Harris,IND,550097,0,0,35,35,04
-Oklahoma,State House,Stephen Covert,DEM,550097,0,0,207,207,10
-Oklahoma,State House,Gary Banz,REP,550097,0,0,517,517,10
+Oklahoma,State House,Stephen Covert,DEM,550097,0,0,207,207,101
+Oklahoma,State House,Gary Banz,REP,550097,0,0,517,517,101
 Oklahoma,President,Barack Obama,DEM,550098,0,0,340,340,
 Oklahoma,President,Mitt Romney,REP,550098,0,0,993,993,
 Oklahoma,U.S. House,Donna Marie Bebo,DEM,550098,0,0,275,275,04
 Oklahoma,U.S. House,Tom Cole,REP,550098,0,0,984,984,04
 Oklahoma,U.S. House,Rj Harris,IND,550098,0,0,62,62,04
-Oklahoma,State House,Stephen Covert,DEM,550098,0,0,307,307,10
-Oklahoma,State House,Gary Banz,REP,550098,0,0,1004,1004,10
+Oklahoma,State House,Stephen Covert,DEM,550098,0,0,307,307,101
+Oklahoma,State House,Gary Banz,REP,550098,0,0,1004,1004,101
 Oklahoma,President,Barack Obama,DEM,550099,0,0,321,321,
 Oklahoma,President,Mitt Romney,REP,550099,0,0,687,687,
 Oklahoma,U.S. House,Tom Guild,DEM,550099,0,0,284,284,05
@@ -8039,16 +8039,16 @@ Oklahoma,U.S. House,Tom Guild,DEM,550253,0,0,83,83,05
 Oklahoma,U.S. House,James Lankford,REP,550253,0,0,353,353,05
 Oklahoma,U.S. House,Pat Martin,IND,550253,0,0,9,9,05
 Oklahoma,U.S. House,Robert Murphy,IND,550253,0,0,11,11,05
-Oklahoma,State House,Stephen Covert,DEM,550253,0,0,100,100,10
-Oklahoma,State House,Gary Banz,REP,550253,0,0,352,352,10
+Oklahoma,State House,Stephen Covert,DEM,550253,0,0,100,100,101
+Oklahoma,State House,Gary Banz,REP,550253,0,0,352,352,101
 Oklahoma,President,Barack Obama,DEM,550254,0,0,266,266,
 Oklahoma,President,Mitt Romney,REP,550254,0,0,923,923,
 Oklahoma,U.S. House,Tom Guild,DEM,550254,0,0,233,233,05
 Oklahoma,U.S. House,James Lankford,REP,550254,0,0,877,877,05
 Oklahoma,U.S. House,Pat Martin,IND,550254,0,0,28,28,05
 Oklahoma,U.S. House,Robert Murphy,IND,550254,0,0,38,38,05
-Oklahoma,State House,Stephen Covert,DEM,550254,0,0,289,289,10
-Oklahoma,State House,Gary Banz,REP,550254,0,0,864,864,10
+Oklahoma,State House,Stephen Covert,DEM,550254,0,0,289,289,101
+Oklahoma,State House,Gary Banz,REP,550254,0,0,864,864,101
 Oklahoma,President,Barack Obama,DEM,550255,0,0,0,0,
 Oklahoma,President,Mitt Romney,REP,550255,0,0,0,0,
 Oklahoma,U.S. House,Donna Marie Bebo,DEM,550255,0,0,0,0,04
@@ -8081,8 +8081,8 @@ Oklahoma,State House,Kay Floyd,DEM,559999,266,419,0,685,88
 Oklahoma,State House,Aaron Kaspereit,REP,559999,181,112,0,293,88
 Oklahoma,State House,Anastasia Pittman,DEM,559999,408,1841,0,2249,99
 Oklahoma,State House,Willard Linzy,REP,559999,123,157,0,280,99
-Oklahoma,State House,Stephen Covert,DEM,559999,242,287,0,529,10
-Oklahoma,State House,Gary Banz,REP,559999,575,181,0,756,10
+Oklahoma,State House,Stephen Covert,DEM,559999,242,287,0,529,101
+Oklahoma,State House,Gary Banz,REP,559999,575,181,0,756,101
 Okmulgee,President,Barack Obama,DEM,560001,2,58,165,225,
 Okmulgee,President,Mitt Romney,REP,560001,7,14,39,60,
 Okmulgee,U.S. House,Rob Wallace,DEM,560001,2,54,160,216,02

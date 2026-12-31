@@ -53052,9 +53052,9 @@ Oklahoma,State Senate,Tim Haws,REP,550009,0,0,201,201,30
 Oklahoma,State Senate,Evan Vincent,REP,550009,0,0,8,8,30
 Oklahoma,State Senate,Eric Roberts,REP,550009,0,0,7,7,30
 Oklahoma,State Senate,Erick Harris,REP,550009,0,0,11,11,30
-Oklahoma,State House,Julie Roach,REP,550009,0,0,66,66,10
-Oklahoma,State House,Marilyn Stark,REP,550009,0,0,138,138,10
-Oklahoma,State House,Paul Abner,REP,550009,0,0,51,51,10
+Oklahoma,State House,Julie Roach,REP,550009,0,0,66,66,100
+Oklahoma,State House,Marilyn Stark,REP,550009,0,0,138,138,100
+Oklahoma,State House,Paul Abner,REP,550009,0,0,51,51,100
 Oklahoma,Governor,Chris Powell,LIB,550009,0,0,4,4,
 Oklahoma,Governor,Rex Lawhorn,LIB,550009,0,0,0,0,
 Oklahoma,Governor,Joe Exotic,LIB,550009,0,0,0,0,
@@ -53076,8 +53076,8 @@ Oklahoma,U.S. House,Tyson Todd Meade,DEM,550009,0,0,11,11,05
 Oklahoma,U.S. House,Kendra Horn,DEM,550009,0,0,45,45,05
 Oklahoma,State Senate,Julia Kirt,DEM,550009,0,0,103,103,30
 Oklahoma,State Senate,Larry Dean Buss,DEM,550009,0,0,18,18,30
-Oklahoma,State House,Donald Wentroth,DEM,550009,0,0,83,83,10
-Oklahoma,State House,Zach Pearson,DEM,550009,0,0,44,44,10
+Oklahoma,State House,Donald Wentroth,DEM,550009,0,0,83,83,100
+Oklahoma,State House,Zach Pearson,DEM,550009,0,0,44,44,100
 Oklahoma,Governor,Christopher Barnett,REP,550010,0,0,1,1,
 Oklahoma,Governor,Dan Fisher,REP,550010,0,0,12,12,
 Oklahoma,Governor,Eric Foutch,REP,550010,0,0,1,1,
@@ -53299,9 +53299,9 @@ Oklahoma,State Senate,Tim Haws,REP,550013,0,0,79,79,30
 Oklahoma,State Senate,Evan Vincent,REP,550013,0,0,28,28,30
 Oklahoma,State Senate,Eric Roberts,REP,550013,0,0,31,31,30
 Oklahoma,State Senate,Erick Harris,REP,550013,0,0,46,46,30
-Oklahoma,State House,Julie Roach,REP,550013,0,0,88,88,10
-Oklahoma,State House,Marilyn Stark,REP,550013,0,0,113,113,10
-Oklahoma,State House,Paul Abner,REP,550013,0,0,70,70,10
+Oklahoma,State House,Julie Roach,REP,550013,0,0,88,88,100
+Oklahoma,State House,Marilyn Stark,REP,550013,0,0,113,113,100
+Oklahoma,State House,Paul Abner,REP,550013,0,0,70,70,100
 Oklahoma,Governor,Chris Powell,LIB,550013,0,0,3,3,
 Oklahoma,Governor,Rex Lawhorn,LIB,550013,0,0,1,1,
 Oklahoma,Governor,Joe Exotic,LIB,550013,0,0,1,1,
@@ -53323,8 +53323,8 @@ Oklahoma,U.S. House,Tyson Todd Meade,DEM,550013,0,0,12,12,05
 Oklahoma,U.S. House,Kendra Horn,DEM,550013,0,0,104,104,05
 Oklahoma,State Senate,Julia Kirt,DEM,550013,0,0,191,191,30
 Oklahoma,State Senate,Larry Dean Buss,DEM,550013,0,0,38,38,30
-Oklahoma,State House,Donald Wentroth,DEM,550013,0,0,107,107,10
-Oklahoma,State House,Zach Pearson,DEM,550013,0,0,118,118,10
+Oklahoma,State House,Donald Wentroth,DEM,550013,0,0,107,107,100
+Oklahoma,State House,Zach Pearson,DEM,550013,0,0,118,118,100
 Oklahoma,Governor,Christopher Barnett,REP,550014,0,0,1,1,
 Oklahoma,Governor,Dan Fisher,REP,550014,0,0,13,13,
 Oklahoma,Governor,Eric Foutch,REP,550014,0,0,0,0,
@@ -53768,10 +53768,10 @@ Oklahoma,Corporation Commissioner,Harold Spradling,REP,550021,0,0,81,81,
 Oklahoma,U.S. House,Gregory Dunson,REP,550021,0,0,81,81,05
 Oklahoma,U.S. House,Dejuan Edwards,REP,550021,0,0,32,32,05
 Oklahoma,U.S. House,Steve Russell,REP,550021,0,0,466,466,05
-Oklahoma,State House,Tess Teague,REP,550021,0,0,217,217,10
-Oklahoma,State House,Robert Manger,REP,550021,0,0,172,172,10
-Oklahoma,State House,Mike Dickson,REP,550021,0,0,79,79,10
-Oklahoma,State House,Rick Horner,REP,550021,0,0,116,116,10
+Oklahoma,State House,Tess Teague,REP,550021,0,0,217,217,101
+Oklahoma,State House,Robert Manger,REP,550021,0,0,172,172,101
+Oklahoma,State House,Mike Dickson,REP,550021,0,0,79,79,101
+Oklahoma,State House,Rick Horner,REP,550021,0,0,116,116,101
 Oklahoma,Governor,Chris Powell,LIB,550021,0,0,2,2,
 Oklahoma,Governor,Rex Lawhorn,LIB,550021,0,0,1,1,
 Oklahoma,Governor,Joe Exotic,LIB,550021,0,0,1,1,
@@ -53791,10 +53791,10 @@ Oklahoma,U.S. House,Elysabeth Britt,DEM,550021,0,0,75,75,05
 Oklahoma,U.S. House,Tom Guild,DEM,550021,0,0,59,59,05
 Oklahoma,U.S. House,Tyson Todd Meade,DEM,550021,0,0,10,10,05
 Oklahoma,U.S. House,Kendra Horn,DEM,550021,0,0,119,119,05
-Oklahoma,State House,Madeline Scott,DEM,550021,0,0,95,95,10
-Oklahoma,State House,John Mckenna,DEM,550021,0,0,62,62,10
-Oklahoma,State House,John Carpenter,DEM,550021,0,0,104,104,10
-Oklahoma,State House,Lauren Grotts,DEM,550021,0,0,64,64,10
+Oklahoma,State House,Madeline Scott,DEM,550021,0,0,95,95,101
+Oklahoma,State House,John Mckenna,DEM,550021,0,0,62,62,101
+Oklahoma,State House,John Carpenter,DEM,550021,0,0,104,104,101
+Oklahoma,State House,Lauren Grotts,DEM,550021,0,0,64,64,101
 Oklahoma,Governor,Christopher Barnett,REP,550022,0,0,2,2,
 Oklahoma,Governor,Dan Fisher,REP,550022,0,0,41,41,
 Oklahoma,Governor,Eric Foutch,REP,550022,0,0,1,1,
@@ -53828,10 +53828,10 @@ Oklahoma,Corporation Commissioner,Brian Bingman,REP,550022,0,0,110,110,
 Oklahoma,Corporation Commissioner,Harold Spradling,REP,550022,0,0,43,43,
 Oklahoma,U.S. House,Tom Cole,REP,550022,0,0,202,202,04
 Oklahoma,U.S. House,James Taylor,REP,550022,0,0,124,124,04
-Oklahoma,State House,Tess Teague,REP,550022,0,0,118,118,10
-Oklahoma,State House,Robert Manger,REP,550022,0,0,76,76,10
-Oklahoma,State House,Mike Dickson,REP,550022,0,0,44,44,10
-Oklahoma,State House,Rick Horner,REP,550022,0,0,80,80,10
+Oklahoma,State House,Tess Teague,REP,550022,0,0,118,118,101
+Oklahoma,State House,Robert Manger,REP,550022,0,0,76,76,101
+Oklahoma,State House,Mike Dickson,REP,550022,0,0,44,44,101
+Oklahoma,State House,Rick Horner,REP,550022,0,0,80,80,101
 Oklahoma,Governor,Chris Powell,LIB,550022,0,0,2,2,
 Oklahoma,Governor,Rex Lawhorn,LIB,550022,0,0,0,0,
 Oklahoma,Governor,Joe Exotic,LIB,550022,0,0,0,0,
@@ -53849,10 +53849,10 @@ Oklahoma,U.S. House,Roxann Klutts,DEM,550022,0,0,23,23,04
 Oklahoma,U.S. House,Mary Brannon,DEM,550022,0,0,47,47,04
 Oklahoma,U.S. House,Fred Gipson,DEM,550022,0,0,28,28,04
 Oklahoma,U.S. House,Mallory Varner,DEM,550022,0,0,34,34,04
-Oklahoma,State House,Madeline Scott,DEM,550022,0,0,50,50,10
-Oklahoma,State House,John Mckenna,DEM,550022,0,0,15,15,10
-Oklahoma,State House,John Carpenter,DEM,550022,0,0,39,39,10
-Oklahoma,State House,Lauren Grotts,DEM,550022,0,0,31,31,10
+Oklahoma,State House,Madeline Scott,DEM,550022,0,0,50,50,101
+Oklahoma,State House,John Mckenna,DEM,550022,0,0,15,15,101
+Oklahoma,State House,John Carpenter,DEM,550022,0,0,39,39,101
+Oklahoma,State House,Lauren Grotts,DEM,550022,0,0,31,31,101
 Oklahoma,Governor,Christopher Barnett,REP,550023,0,0,1,1,
 Oklahoma,Governor,Dan Fisher,REP,550023,0,0,21,21,
 Oklahoma,Governor,Eric Foutch,REP,550023,0,0,2,2,
@@ -53886,10 +53886,10 @@ Oklahoma,Corporation Commissioner,Brian Bingman,REP,550023,0,0,195,195,
 Oklahoma,Corporation Commissioner,Harold Spradling,REP,550023,0,0,48,48,
 Oklahoma,U.S. House,Tom Cole,REP,550023,0,0,292,292,04
 Oklahoma,U.S. House,James Taylor,REP,550023,0,0,174,174,04
-Oklahoma,State House,Tess Teague,REP,550023,0,0,170,170,10
-Oklahoma,State House,Robert Manger,REP,550023,0,0,135,135,10
-Oklahoma,State House,Mike Dickson,REP,550023,0,0,86,86,10
-Oklahoma,State House,Rick Horner,REP,550023,0,0,64,64,10
+Oklahoma,State House,Tess Teague,REP,550023,0,0,170,170,101
+Oklahoma,State House,Robert Manger,REP,550023,0,0,135,135,101
+Oklahoma,State House,Mike Dickson,REP,550023,0,0,86,86,101
+Oklahoma,State House,Rick Horner,REP,550023,0,0,64,64,101
 Oklahoma,Governor,Chris Powell,LIB,550023,0,0,1,1,
 Oklahoma,Governor,Rex Lawhorn,LIB,550023,0,0,3,3,
 Oklahoma,Governor,Joe Exotic,LIB,550023,0,0,1,1,
@@ -53907,10 +53907,10 @@ Oklahoma,U.S. House,Roxann Klutts,DEM,550023,0,0,46,46,04
 Oklahoma,U.S. House,Mary Brannon,DEM,550023,0,0,88,88,04
 Oklahoma,U.S. House,Fred Gipson,DEM,550023,0,0,54,54,04
 Oklahoma,U.S. House,Mallory Varner,DEM,550023,0,0,48,48,04
-Oklahoma,State House,Madeline Scott,DEM,550023,0,0,81,81,10
-Oklahoma,State House,John Mckenna,DEM,550023,0,0,43,43,10
-Oklahoma,State House,John Carpenter,DEM,550023,0,0,85,85,10
-Oklahoma,State House,Lauren Grotts,DEM,550023,0,0,36,36,10
+Oklahoma,State House,Madeline Scott,DEM,550023,0,0,81,81,101
+Oklahoma,State House,John Mckenna,DEM,550023,0,0,43,43,101
+Oklahoma,State House,John Carpenter,DEM,550023,0,0,85,85,101
+Oklahoma,State House,Lauren Grotts,DEM,550023,0,0,36,36,101
 Oklahoma,Governor,Christopher Barnett,REP,550024,0,0,0,0,
 Oklahoma,Governor,Dan Fisher,REP,550024,0,0,5,5,
 Oklahoma,Governor,Eric Foutch,REP,550024,0,0,0,0,
@@ -54058,10 +54058,10 @@ Oklahoma,Corporation Commissioner,Brian Bingman,REP,550026,0,0,97,97,
 Oklahoma,Corporation Commissioner,Harold Spradling,REP,550026,0,0,47,47,
 Oklahoma,U.S. House,Tom Cole,REP,550026,0,0,195,195,04
 Oklahoma,U.S. House,James Taylor,REP,550026,0,0,75,75,04
-Oklahoma,State House,Tess Teague,REP,550026,0,0,97,97,10
-Oklahoma,State House,Robert Manger,REP,550026,0,0,65,65,10
-Oklahoma,State House,Mike Dickson,REP,550026,0,0,43,43,10
-Oklahoma,State House,Rick Horner,REP,550026,0,0,50,50,10
+Oklahoma,State House,Tess Teague,REP,550026,0,0,97,97,101
+Oklahoma,State House,Robert Manger,REP,550026,0,0,65,65,101
+Oklahoma,State House,Mike Dickson,REP,550026,0,0,43,43,101
+Oklahoma,State House,Rick Horner,REP,550026,0,0,50,50,101
 Oklahoma,Governor,Chris Powell,LIB,550026,0,0,0,0,
 Oklahoma,Governor,Rex Lawhorn,LIB,550026,0,0,0,0,
 Oklahoma,Governor,Joe Exotic,LIB,550026,0,0,0,0,
@@ -54079,10 +54079,10 @@ Oklahoma,U.S. House,Roxann Klutts,DEM,550026,0,0,27,27,04
 Oklahoma,U.S. House,Mary Brannon,DEM,550026,0,0,48,48,04
 Oklahoma,U.S. House,Fred Gipson,DEM,550026,0,0,38,38,04
 Oklahoma,U.S. House,Mallory Varner,DEM,550026,0,0,32,32,04
-Oklahoma,State House,Madeline Scott,DEM,550026,0,0,47,47,10
-Oklahoma,State House,John Mckenna,DEM,550026,0,0,20,20,10
-Oklahoma,State House,John Carpenter,DEM,550026,0,0,55,55,10
-Oklahoma,State House,Lauren Grotts,DEM,550026,0,0,25,25,10
+Oklahoma,State House,Madeline Scott,DEM,550026,0,0,47,47,101
+Oklahoma,State House,John Mckenna,DEM,550026,0,0,20,20,101
+Oklahoma,State House,John Carpenter,DEM,550026,0,0,55,55,101
+Oklahoma,State House,Lauren Grotts,DEM,550026,0,0,25,25,101
 Oklahoma,Governor,Christopher Barnett,REP,550027,0,0,0,0,
 Oklahoma,Governor,Dan Fisher,REP,550027,0,0,8,8,
 Oklahoma,Governor,Eric Foutch,REP,550027,0,0,0,0,
@@ -54116,10 +54116,10 @@ Oklahoma,Corporation Commissioner,Brian Bingman,REP,550027,0,0,23,23,
 Oklahoma,Corporation Commissioner,Harold Spradling,REP,550027,0,0,10,10,
 Oklahoma,U.S. House,Tom Cole,REP,550027,0,0,26,26,04
 Oklahoma,U.S. House,James Taylor,REP,550027,0,0,26,26,04
-Oklahoma,State House,Tess Teague,REP,550027,0,0,23,23,10
-Oklahoma,State House,Robert Manger,REP,550027,0,0,9,9,10
-Oklahoma,State House,Mike Dickson,REP,550027,0,0,5,5,10
-Oklahoma,State House,Rick Horner,REP,550027,0,0,13,13,10
+Oklahoma,State House,Tess Teague,REP,550027,0,0,23,23,101
+Oklahoma,State House,Robert Manger,REP,550027,0,0,9,9,101
+Oklahoma,State House,Mike Dickson,REP,550027,0,0,5,5,101
+Oklahoma,State House,Rick Horner,REP,550027,0,0,13,13,101
 Oklahoma,Governor,Chris Powell,LIB,550027,0,0,0,0,
 Oklahoma,Governor,Rex Lawhorn,LIB,550027,0,0,0,0,
 Oklahoma,Governor,Joe Exotic,LIB,550027,0,0,0,0,
@@ -54139,10 +54139,10 @@ Oklahoma,U.S. House,Fred Gipson,DEM,550027,0,0,6,6,04
 Oklahoma,U.S. House,Mallory Varner,DEM,550027,0,0,7,7,04
 Oklahoma,State Senate,Christine Byrd,DEM,550027,0,0,23,23,48
 Oklahoma,State Senate,George Young,DEM,550027,0,0,13,13,48
-Oklahoma,State House,Madeline Scott,DEM,550027,0,0,16,16,10
-Oklahoma,State House,John Mckenna,DEM,550027,0,0,3,3,10
-Oklahoma,State House,John Carpenter,DEM,550027,0,0,9,9,10
-Oklahoma,State House,Lauren Grotts,DEM,550027,0,0,9,9,10
+Oklahoma,State House,Madeline Scott,DEM,550027,0,0,16,16,101
+Oklahoma,State House,John Mckenna,DEM,550027,0,0,3,3,101
+Oklahoma,State House,John Carpenter,DEM,550027,0,0,9,9,101
+Oklahoma,State House,Lauren Grotts,DEM,550027,0,0,9,9,101
 Oklahoma,Governor,Christopher Barnett,REP,550028,0,0,0,0,
 Oklahoma,Governor,Dan Fisher,REP,550028,0,0,12,12,
 Oklahoma,Governor,Eric Foutch,REP,550028,0,0,0,0,
@@ -56377,10 +56377,10 @@ Oklahoma,Corporation Commissioner,Harold Spradling,REP,550067,0,0,69,69,
 Oklahoma,U.S. House,Gregory Dunson,REP,550067,0,0,71,71,05
 Oklahoma,U.S. House,Dejuan Edwards,REP,550067,0,0,32,32,05
 Oklahoma,U.S. House,Steve Russell,REP,550067,0,0,365,365,05
-Oklahoma,State House,Tess Teague,REP,550067,0,0,189,189,10
-Oklahoma,State House,Robert Manger,REP,550067,0,0,96,96,10
-Oklahoma,State House,Mike Dickson,REP,550067,0,0,65,65,10
-Oklahoma,State House,Rick Horner,REP,550067,0,0,100,100,10
+Oklahoma,State House,Tess Teague,REP,550067,0,0,189,189,101
+Oklahoma,State House,Robert Manger,REP,550067,0,0,96,96,101
+Oklahoma,State House,Mike Dickson,REP,550067,0,0,65,65,101
+Oklahoma,State House,Rick Horner,REP,550067,0,0,100,100,101
 Oklahoma,Governor,Chris Powell,LIB,550067,0,0,1,1,
 Oklahoma,Governor,Rex Lawhorn,LIB,550067,0,0,5,5,
 Oklahoma,Governor,Joe Exotic,LIB,550067,0,0,3,3,
@@ -56400,10 +56400,10 @@ Oklahoma,U.S. House,Elysabeth Britt,DEM,550067,0,0,27,27,05
 Oklahoma,U.S. House,Tom Guild,DEM,550067,0,0,59,59,05
 Oklahoma,U.S. House,Tyson Todd Meade,DEM,550067,0,0,14,14,05
 Oklahoma,U.S. House,Kendra Horn,DEM,550067,0,0,109,109,05
-Oklahoma,State House,Madeline Scott,DEM,550067,0,0,92,92,10
-Oklahoma,State House,John Mckenna,DEM,550067,0,0,42,42,10
-Oklahoma,State House,John Carpenter,DEM,550067,0,0,67,67,10
-Oklahoma,State House,Lauren Grotts,DEM,550067,0,0,58,58,10
+Oklahoma,State House,Madeline Scott,DEM,550067,0,0,92,92,101
+Oklahoma,State House,John Mckenna,DEM,550067,0,0,42,42,101
+Oklahoma,State House,John Carpenter,DEM,550067,0,0,67,67,101
+Oklahoma,State House,Lauren Grotts,DEM,550067,0,0,58,58,101
 Oklahoma,Governor,Christopher Barnett,REP,550068,0,0,6,6,
 Oklahoma,Governor,Dan Fisher,REP,550068,0,0,23,23,
 Oklahoma,Governor,Eric Foutch,REP,550068,0,0,2,2,
@@ -57531,10 +57531,10 @@ Oklahoma,Corporation Commissioner,Brian Bingman,REP,550088,0,0,19,19,
 Oklahoma,Corporation Commissioner,Harold Spradling,REP,550088,0,0,10,10,
 Oklahoma,U.S. House,Tom Cole,REP,550088,0,0,39,39,04
 Oklahoma,U.S. House,James Taylor,REP,550088,0,0,21,21,04
-Oklahoma,State House,Tess Teague,REP,550088,0,0,35,35,10
-Oklahoma,State House,Robert Manger,REP,550088,0,0,10,10,10
-Oklahoma,State House,Mike Dickson,REP,550088,0,0,6,6,10
-Oklahoma,State House,Rick Horner,REP,550088,0,0,10,10,10
+Oklahoma,State House,Tess Teague,REP,550088,0,0,35,35,101
+Oklahoma,State House,Robert Manger,REP,550088,0,0,10,10,101
+Oklahoma,State House,Mike Dickson,REP,550088,0,0,6,6,101
+Oklahoma,State House,Rick Horner,REP,550088,0,0,10,10,101
 Oklahoma,Governor,Chris Powell,LIB,550088,0,0,0,0,
 Oklahoma,Governor,Rex Lawhorn,LIB,550088,0,0,0,0,
 Oklahoma,Governor,Joe Exotic,LIB,550088,0,0,0,0,
@@ -57552,10 +57552,10 @@ Oklahoma,U.S. House,Roxann Klutts,DEM,550088,0,0,24,24,04
 Oklahoma,U.S. House,Mary Brannon,DEM,550088,0,0,54,54,04
 Oklahoma,U.S. House,Fred Gipson,DEM,550088,0,0,27,27,04
 Oklahoma,U.S. House,Mallory Varner,DEM,550088,0,0,26,26,04
-Oklahoma,State House,Madeline Scott,DEM,550088,0,0,47,47,10
-Oklahoma,State House,John Mckenna,DEM,550088,0,0,22,22,10
-Oklahoma,State House,John Carpenter,DEM,550088,0,0,29,29,10
-Oklahoma,State House,Lauren Grotts,DEM,550088,0,0,35,35,10
+Oklahoma,State House,Madeline Scott,DEM,550088,0,0,47,47,101
+Oklahoma,State House,John Mckenna,DEM,550088,0,0,22,22,101
+Oklahoma,State House,John Carpenter,DEM,550088,0,0,29,29,101
+Oklahoma,State House,Lauren Grotts,DEM,550088,0,0,35,35,101
 Oklahoma,Governor,Christopher Barnett,REP,550089,0,0,0,0,
 Oklahoma,Governor,Dan Fisher,REP,550089,0,0,8,8,
 Oklahoma,Governor,Eric Foutch,REP,550089,0,0,0,0,
@@ -57645,10 +57645,10 @@ Oklahoma,Corporation Commissioner,Harold Spradling,REP,550090,0,0,3,3,
 Oklahoma,U.S. House,Gregory Dunson,REP,550090,0,0,4,4,05
 Oklahoma,U.S. House,Dejuan Edwards,REP,550090,0,0,4,4,05
 Oklahoma,U.S. House,Steve Russell,REP,550090,0,0,17,17,05
-Oklahoma,State House,Tess Teague,REP,550090,0,0,13,13,10
-Oklahoma,State House,Robert Manger,REP,550090,0,0,7,7,10
-Oklahoma,State House,Mike Dickson,REP,550090,0,0,4,4,10
-Oklahoma,State House,Rick Horner,REP,550090,0,0,2,2,10
+Oklahoma,State House,Tess Teague,REP,550090,0,0,13,13,101
+Oklahoma,State House,Robert Manger,REP,550090,0,0,7,7,101
+Oklahoma,State House,Mike Dickson,REP,550090,0,0,4,4,101
+Oklahoma,State House,Rick Horner,REP,550090,0,0,2,2,101
 Oklahoma,Governor,Chris Powell,LIB,550090,0,0,0,0,
 Oklahoma,Governor,Rex Lawhorn,LIB,550090,0,0,0,0,
 Oklahoma,Governor,Joe Exotic,LIB,550090,0,0,0,0,
@@ -57670,10 +57670,10 @@ Oklahoma,U.S. House,Tyson Todd Meade,DEM,550090,0,0,2,2,05
 Oklahoma,U.S. House,Kendra Horn,DEM,550090,0,0,20,20,05
 Oklahoma,State Senate,Christine Byrd,DEM,550090,0,0,33,33,48
 Oklahoma,State Senate,George Young,DEM,550090,0,0,14,14,48
-Oklahoma,State House,Madeline Scott,DEM,550090,0,0,14,14,10
-Oklahoma,State House,John Mckenna,DEM,550090,0,0,6,6,10
-Oklahoma,State House,John Carpenter,DEM,550090,0,0,11,11,10
-Oklahoma,State House,Lauren Grotts,DEM,550090,0,0,16,16,10
+Oklahoma,State House,Madeline Scott,DEM,550090,0,0,14,14,101
+Oklahoma,State House,John Mckenna,DEM,550090,0,0,6,6,101
+Oklahoma,State House,John Carpenter,DEM,550090,0,0,11,11,101
+Oklahoma,State House,Lauren Grotts,DEM,550090,0,0,16,16,101
 Oklahoma,Governor,Christopher Barnett,REP,550091,0,0,2,2,
 Oklahoma,Governor,Dan Fisher,REP,550091,0,0,3,3,
 Oklahoma,Governor,Eric Foutch,REP,550091,0,0,0,0,
@@ -57707,10 +57707,10 @@ Oklahoma,Corporation Commissioner,Brian Bingman,REP,550091,0,0,17,17,
 Oklahoma,Corporation Commissioner,Harold Spradling,REP,550091,0,0,7,7,
 Oklahoma,U.S. House,Tom Cole,REP,550091,0,0,28,28,04
 Oklahoma,U.S. House,James Taylor,REP,550091,0,0,24,24,04
-Oklahoma,State House,Tess Teague,REP,550091,0,0,25,25,10
-Oklahoma,State House,Robert Manger,REP,550091,0,0,10,10,10
-Oklahoma,State House,Mike Dickson,REP,550091,0,0,7,7,10
-Oklahoma,State House,Rick Horner,REP,550091,0,0,8,8,10
+Oklahoma,State House,Tess Teague,REP,550091,0,0,25,25,101
+Oklahoma,State House,Robert Manger,REP,550091,0,0,10,10,101
+Oklahoma,State House,Mike Dickson,REP,550091,0,0,7,7,101
+Oklahoma,State House,Rick Horner,REP,550091,0,0,8,8,101
 Oklahoma,Governor,Chris Powell,LIB,550091,0,0,1,1,
 Oklahoma,Governor,Rex Lawhorn,LIB,550091,0,0,0,0,
 Oklahoma,Governor,Joe Exotic,LIB,550091,0,0,0,0,
@@ -57730,10 +57730,10 @@ Oklahoma,U.S. House,Fred Gipson,DEM,550091,0,0,10,10,04
 Oklahoma,U.S. House,Mallory Varner,DEM,550091,0,0,20,20,04
 Oklahoma,State Senate,Christine Byrd,DEM,550091,0,0,45,45,48
 Oklahoma,State Senate,George Young,DEM,550091,0,0,27,27,48
-Oklahoma,State House,Madeline Scott,DEM,550091,0,0,23,23,10
-Oklahoma,State House,John Mckenna,DEM,550091,0,0,9,9,10
-Oklahoma,State House,John Carpenter,DEM,550091,0,0,18,18,10
-Oklahoma,State House,Lauren Grotts,DEM,550091,0,0,22,22,10
+Oklahoma,State House,Madeline Scott,DEM,550091,0,0,23,23,101
+Oklahoma,State House,John Mckenna,DEM,550091,0,0,9,9,101
+Oklahoma,State House,John Carpenter,DEM,550091,0,0,18,18,101
+Oklahoma,State House,Lauren Grotts,DEM,550091,0,0,22,22,101
 Oklahoma,Governor,Christopher Barnett,REP,550092,0,0,4,4,
 Oklahoma,Governor,Dan Fisher,REP,550092,0,0,27,27,
 Oklahoma,Governor,Eric Foutch,REP,550092,0,0,1,1,
@@ -57767,10 +57767,10 @@ Oklahoma,Corporation Commissioner,Brian Bingman,REP,550092,0,0,136,136,
 Oklahoma,Corporation Commissioner,Harold Spradling,REP,550092,0,0,50,50,
 Oklahoma,U.S. House,Tom Cole,REP,550092,0,0,248,248,04
 Oklahoma,U.S. House,James Taylor,REP,550092,0,0,129,129,04
-Oklahoma,State House,Tess Teague,REP,550092,0,0,133,133,10
-Oklahoma,State House,Robert Manger,REP,550092,0,0,77,77,10
-Oklahoma,State House,Mike Dickson,REP,550092,0,0,59,59,10
-Oklahoma,State House,Rick Horner,REP,550092,0,0,97,97,10
+Oklahoma,State House,Tess Teague,REP,550092,0,0,133,133,101
+Oklahoma,State House,Robert Manger,REP,550092,0,0,77,77,101
+Oklahoma,State House,Mike Dickson,REP,550092,0,0,59,59,101
+Oklahoma,State House,Rick Horner,REP,550092,0,0,97,97,101
 Oklahoma,Governor,Chris Powell,LIB,550092,0,0,1,1,
 Oklahoma,Governor,Rex Lawhorn,LIB,550092,0,0,2,2,
 Oklahoma,Governor,Joe Exotic,LIB,550092,0,0,3,3,
@@ -57788,10 +57788,10 @@ Oklahoma,U.S. House,Roxann Klutts,DEM,550092,0,0,102,102,04
 Oklahoma,U.S. House,Mary Brannon,DEM,550092,0,0,182,182,04
 Oklahoma,U.S. House,Fred Gipson,DEM,550092,0,0,112,112,04
 Oklahoma,U.S. House,Mallory Varner,DEM,550092,0,0,102,102,04
-Oklahoma,State House,Madeline Scott,DEM,550092,0,0,157,157,10
-Oklahoma,State House,John Mckenna,DEM,550092,0,0,64,64,10
-Oklahoma,State House,John Carpenter,DEM,550092,0,0,143,143,10
-Oklahoma,State House,Lauren Grotts,DEM,550092,0,0,143,143,10
+Oklahoma,State House,Madeline Scott,DEM,550092,0,0,157,157,101
+Oklahoma,State House,John Mckenna,DEM,550092,0,0,64,64,101
+Oklahoma,State House,John Carpenter,DEM,550092,0,0,143,143,101
+Oklahoma,State House,Lauren Grotts,DEM,550092,0,0,143,143,101
 Oklahoma,Governor,Christopher Barnett,REP,550093,0,0,4,4,
 Oklahoma,Governor,Dan Fisher,REP,550093,0,0,11,11,
 Oklahoma,Governor,Eric Foutch,REP,550093,0,0,1,1,
@@ -57825,10 +57825,10 @@ Oklahoma,Corporation Commissioner,Brian Bingman,REP,550093,0,0,103,103,
 Oklahoma,Corporation Commissioner,Harold Spradling,REP,550093,0,0,41,41,
 Oklahoma,U.S. House,Tom Cole,REP,550093,0,0,199,199,04
 Oklahoma,U.S. House,James Taylor,REP,550093,0,0,104,104,04
-Oklahoma,State House,Tess Teague,REP,550093,0,0,110,110,10
-Oklahoma,State House,Robert Manger,REP,550093,0,0,82,82,10
-Oklahoma,State House,Mike Dickson,REP,550093,0,0,46,46,10
-Oklahoma,State House,Rick Horner,REP,550093,0,0,58,58,10
+Oklahoma,State House,Tess Teague,REP,550093,0,0,110,110,101
+Oklahoma,State House,Robert Manger,REP,550093,0,0,82,82,101
+Oklahoma,State House,Mike Dickson,REP,550093,0,0,46,46,101
+Oklahoma,State House,Rick Horner,REP,550093,0,0,58,58,101
 Oklahoma,Governor,Chris Powell,LIB,550093,0,0,0,0,
 Oklahoma,Governor,Rex Lawhorn,LIB,550093,0,0,0,0,
 Oklahoma,Governor,Joe Exotic,LIB,550093,0,0,1,1,
@@ -57846,10 +57846,10 @@ Oklahoma,U.S. House,Roxann Klutts,DEM,550093,0,0,36,36,04
 Oklahoma,U.S. House,Mary Brannon,DEM,550093,0,0,54,54,04
 Oklahoma,U.S. House,Fred Gipson,DEM,550093,0,0,20,20,04
 Oklahoma,U.S. House,Mallory Varner,DEM,550093,0,0,41,41,04
-Oklahoma,State House,Madeline Scott,DEM,550093,0,0,46,46,10
-Oklahoma,State House,John Mckenna,DEM,550093,0,0,24,24,10
-Oklahoma,State House,John Carpenter,DEM,550093,0,0,48,48,10
-Oklahoma,State House,Lauren Grotts,DEM,550093,0,0,43,43,10
+Oklahoma,State House,Madeline Scott,DEM,550093,0,0,46,46,101
+Oklahoma,State House,John Mckenna,DEM,550093,0,0,24,24,101
+Oklahoma,State House,John Carpenter,DEM,550093,0,0,48,48,101
+Oklahoma,State House,Lauren Grotts,DEM,550093,0,0,43,43,101
 Oklahoma,Governor,Christopher Barnett,REP,550094,0,0,4,4,
 Oklahoma,Governor,Dan Fisher,REP,550094,0,0,25,25,
 Oklahoma,Governor,Eric Foutch,REP,550094,0,0,2,2,
@@ -57883,10 +57883,10 @@ Oklahoma,Corporation Commissioner,Brian Bingman,REP,550094,0,0,147,147,
 Oklahoma,Corporation Commissioner,Harold Spradling,REP,550094,0,0,59,59,
 Oklahoma,U.S. House,Tom Cole,REP,550094,0,0,255,255,04
 Oklahoma,U.S. House,James Taylor,REP,550094,0,0,153,153,04
-Oklahoma,State House,Tess Teague,REP,550094,0,0,138,138,10
-Oklahoma,State House,Robert Manger,REP,550094,0,0,88,88,10
-Oklahoma,State House,Mike Dickson,REP,550094,0,0,52,52,10
-Oklahoma,State House,Rick Horner,REP,550094,0,0,121,121,10
+Oklahoma,State House,Tess Teague,REP,550094,0,0,138,138,101
+Oklahoma,State House,Robert Manger,REP,550094,0,0,88,88,101
+Oklahoma,State House,Mike Dickson,REP,550094,0,0,52,52,101
+Oklahoma,State House,Rick Horner,REP,550094,0,0,121,121,101
 Oklahoma,Governor,Chris Powell,LIB,550094,0,0,2,2,
 Oklahoma,Governor,Rex Lawhorn,LIB,550094,0,0,1,1,
 Oklahoma,Governor,Joe Exotic,LIB,550094,0,0,0,0,
@@ -57904,10 +57904,10 @@ Oklahoma,U.S. House,Roxann Klutts,DEM,550094,0,0,49,49,04
 Oklahoma,U.S. House,Mary Brannon,DEM,550094,0,0,122,122,04
 Oklahoma,U.S. House,Fred Gipson,DEM,550094,0,0,74,74,04
 Oklahoma,U.S. House,Mallory Varner,DEM,550094,0,0,72,72,04
-Oklahoma,State House,Madeline Scott,DEM,550094,0,0,86,86,10
-Oklahoma,State House,John Mckenna,DEM,550094,0,0,45,45,10
-Oklahoma,State House,John Carpenter,DEM,550094,0,0,110,110,10
-Oklahoma,State House,Lauren Grotts,DEM,550094,0,0,84,84,10
+Oklahoma,State House,Madeline Scott,DEM,550094,0,0,86,86,101
+Oklahoma,State House,John Mckenna,DEM,550094,0,0,45,45,101
+Oklahoma,State House,John Carpenter,DEM,550094,0,0,110,110,101
+Oklahoma,State House,Lauren Grotts,DEM,550094,0,0,84,84,101
 Oklahoma,Governor,Christopher Barnett,REP,550095,0,0,2,2,
 Oklahoma,Governor,Dan Fisher,REP,550095,0,0,31,31,
 Oklahoma,Governor,Eric Foutch,REP,550095,0,0,2,2,
@@ -57941,10 +57941,10 @@ Oklahoma,Corporation Commissioner,Brian Bingman,REP,550095,0,0,106,106,
 Oklahoma,Corporation Commissioner,Harold Spradling,REP,550095,0,0,40,40,
 Oklahoma,U.S. House,Tom Cole,REP,550095,0,0,217,217,04
 Oklahoma,U.S. House,James Taylor,REP,550095,0,0,105,105,04
-Oklahoma,State House,Tess Teague,REP,550095,0,0,100,100,10
-Oklahoma,State House,Robert Manger,REP,550095,0,0,95,95,10
-Oklahoma,State House,Mike Dickson,REP,550095,0,0,38,38,10
-Oklahoma,State House,Rick Horner,REP,550095,0,0,77,77,10
+Oklahoma,State House,Tess Teague,REP,550095,0,0,100,100,101
+Oklahoma,State House,Robert Manger,REP,550095,0,0,95,95,101
+Oklahoma,State House,Mike Dickson,REP,550095,0,0,38,38,101
+Oklahoma,State House,Rick Horner,REP,550095,0,0,77,77,101
 Oklahoma,Governor,Chris Powell,LIB,550095,0,0,0,0,
 Oklahoma,Governor,Rex Lawhorn,LIB,550095,0,0,1,1,
 Oklahoma,Governor,Joe Exotic,LIB,550095,0,0,1,1,
@@ -57962,10 +57962,10 @@ Oklahoma,U.S. House,Roxann Klutts,DEM,550095,0,0,32,32,04
 Oklahoma,U.S. House,Mary Brannon,DEM,550095,0,0,80,80,04
 Oklahoma,U.S. House,Fred Gipson,DEM,550095,0,0,50,50,04
 Oklahoma,U.S. House,Mallory Varner,DEM,550095,0,0,37,37,04
-Oklahoma,State House,Madeline Scott,DEM,550095,0,0,62,62,10
-Oklahoma,State House,John Mckenna,DEM,550095,0,0,34,34,10
-Oklahoma,State House,John Carpenter,DEM,550095,0,0,73,73,10
-Oklahoma,State House,Lauren Grotts,DEM,550095,0,0,37,37,10
+Oklahoma,State House,Madeline Scott,DEM,550095,0,0,62,62,101
+Oklahoma,State House,John Mckenna,DEM,550095,0,0,34,34,101
+Oklahoma,State House,John Carpenter,DEM,550095,0,0,73,73,101
+Oklahoma,State House,Lauren Grotts,DEM,550095,0,0,37,37,101
 Oklahoma,Governor,Christopher Barnett,REP,550096,0,0,4,4,
 Oklahoma,Governor,Dan Fisher,REP,550096,0,0,29,29,
 Oklahoma,Governor,Eric Foutch,REP,550096,0,0,3,3,
@@ -57999,10 +57999,10 @@ Oklahoma,Corporation Commissioner,Brian Bingman,REP,550096,0,0,124,124,
 Oklahoma,Corporation Commissioner,Harold Spradling,REP,550096,0,0,65,65,
 Oklahoma,U.S. House,Tom Cole,REP,550096,0,0,253,253,04
 Oklahoma,U.S. House,James Taylor,REP,550096,0,0,121,121,04
-Oklahoma,State House,Tess Teague,REP,550096,0,0,150,150,10
-Oklahoma,State House,Robert Manger,REP,550096,0,0,86,86,10
-Oklahoma,State House,Mike Dickson,REP,550096,0,0,44,44,10
-Oklahoma,State House,Rick Horner,REP,550096,0,0,82,82,10
+Oklahoma,State House,Tess Teague,REP,550096,0,0,150,150,101
+Oklahoma,State House,Robert Manger,REP,550096,0,0,86,86,101
+Oklahoma,State House,Mike Dickson,REP,550096,0,0,44,44,101
+Oklahoma,State House,Rick Horner,REP,550096,0,0,82,82,101
 Oklahoma,Governor,Chris Powell,LIB,550096,0,0,6,6,
 Oklahoma,Governor,Rex Lawhorn,LIB,550096,0,0,1,1,
 Oklahoma,Governor,Joe Exotic,LIB,550096,0,0,0,0,
@@ -58020,10 +58020,10 @@ Oklahoma,U.S. House,Roxann Klutts,DEM,550096,0,0,72,72,04
 Oklahoma,U.S. House,Mary Brannon,DEM,550096,0,0,136,136,04
 Oklahoma,U.S. House,Fred Gipson,DEM,550096,0,0,61,61,04
 Oklahoma,U.S. House,Mallory Varner,DEM,550096,0,0,71,71,04
-Oklahoma,State House,Madeline Scott,DEM,550096,0,0,118,118,10
-Oklahoma,State House,John Mckenna,DEM,550096,0,0,51,51,10
-Oklahoma,State House,John Carpenter,DEM,550096,0,0,85,85,10
-Oklahoma,State House,Lauren Grotts,DEM,550096,0,0,92,92,10
+Oklahoma,State House,Madeline Scott,DEM,550096,0,0,118,118,101
+Oklahoma,State House,John Mckenna,DEM,550096,0,0,51,51,101
+Oklahoma,State House,John Carpenter,DEM,550096,0,0,85,85,101
+Oklahoma,State House,Lauren Grotts,DEM,550096,0,0,92,92,101
 Oklahoma,Governor,Christopher Barnett,REP,550097,0,0,2,2,
 Oklahoma,Governor,Dan Fisher,REP,550097,0,0,19,19,
 Oklahoma,Governor,Eric Foutch,REP,550097,0,0,1,1,
@@ -58057,10 +58057,10 @@ Oklahoma,Corporation Commissioner,Brian Bingman,REP,550097,0,0,94,94,
 Oklahoma,Corporation Commissioner,Harold Spradling,REP,550097,0,0,39,39,
 Oklahoma,U.S. House,Tom Cole,REP,550097,0,0,156,156,04
 Oklahoma,U.S. House,James Taylor,REP,550097,0,0,91,91,04
-Oklahoma,State House,Tess Teague,REP,550097,0,0,95,95,10
-Oklahoma,State House,Robert Manger,REP,550097,0,0,46,46,10
-Oklahoma,State House,Mike Dickson,REP,550097,0,0,31,31,10
-Oklahoma,State House,Rick Horner,REP,550097,0,0,74,74,10
+Oklahoma,State House,Tess Teague,REP,550097,0,0,95,95,101
+Oklahoma,State House,Robert Manger,REP,550097,0,0,46,46,101
+Oklahoma,State House,Mike Dickson,REP,550097,0,0,31,31,101
+Oklahoma,State House,Rick Horner,REP,550097,0,0,74,74,101
 Oklahoma,Governor,Chris Powell,LIB,550097,0,0,0,0,
 Oklahoma,Governor,Rex Lawhorn,LIB,550097,0,0,0,0,
 Oklahoma,Governor,Joe Exotic,LIB,550097,0,0,0,0,
@@ -58078,10 +58078,10 @@ Oklahoma,U.S. House,Roxann Klutts,DEM,550097,0,0,47,47,04
 Oklahoma,U.S. House,Mary Brannon,DEM,550097,0,0,96,96,04
 Oklahoma,U.S. House,Fred Gipson,DEM,550097,0,0,55,55,04
 Oklahoma,U.S. House,Mallory Varner,DEM,550097,0,0,59,59,04
-Oklahoma,State House,Madeline Scott,DEM,550097,0,0,85,85,10
-Oklahoma,State House,John Mckenna,DEM,550097,0,0,61,61,10
-Oklahoma,State House,John Carpenter,DEM,550097,0,0,54,54,10
-Oklahoma,State House,Lauren Grotts,DEM,550097,0,0,64,64,10
+Oklahoma,State House,Madeline Scott,DEM,550097,0,0,85,85,101
+Oklahoma,State House,John Mckenna,DEM,550097,0,0,61,61,101
+Oklahoma,State House,John Carpenter,DEM,550097,0,0,54,54,101
+Oklahoma,State House,Lauren Grotts,DEM,550097,0,0,64,64,101
 Oklahoma,Governor,Christopher Barnett,REP,550098,0,0,1,1,
 Oklahoma,Governor,Dan Fisher,REP,550098,0,0,42,42,
 Oklahoma,Governor,Eric Foutch,REP,550098,0,0,6,6,
@@ -58115,10 +58115,10 @@ Oklahoma,Corporation Commissioner,Brian Bingman,REP,550098,0,0,239,239,
 Oklahoma,Corporation Commissioner,Harold Spradling,REP,550098,0,0,86,86,
 Oklahoma,U.S. House,Tom Cole,REP,550098,0,0,436,436,04
 Oklahoma,U.S. House,James Taylor,REP,550098,0,0,216,216,04
-Oklahoma,State House,Tess Teague,REP,550098,0,0,237,237,10
-Oklahoma,State House,Robert Manger,REP,550098,0,0,183,183,10
-Oklahoma,State House,Mike Dickson,REP,550098,0,0,76,76,10
-Oklahoma,State House,Rick Horner,REP,550098,0,0,123,123,10
+Oklahoma,State House,Tess Teague,REP,550098,0,0,237,237,101
+Oklahoma,State House,Robert Manger,REP,550098,0,0,183,183,101
+Oklahoma,State House,Mike Dickson,REP,550098,0,0,76,76,101
+Oklahoma,State House,Rick Horner,REP,550098,0,0,123,123,101
 Oklahoma,Governor,Chris Powell,LIB,550098,0,0,2,2,
 Oklahoma,Governor,Rex Lawhorn,LIB,550098,0,0,1,1,
 Oklahoma,Governor,Joe Exotic,LIB,550098,0,0,0,0,
@@ -58136,10 +58136,10 @@ Oklahoma,U.S. House,Roxann Klutts,DEM,550098,0,0,49,49,04
 Oklahoma,U.S. House,Mary Brannon,DEM,550098,0,0,163,163,04
 Oklahoma,U.S. House,Fred Gipson,DEM,550098,0,0,69,69,04
 Oklahoma,U.S. House,Mallory Varner,DEM,550098,0,0,66,66,04
-Oklahoma,State House,Madeline Scott,DEM,550098,0,0,116,116,10
-Oklahoma,State House,John Mckenna,DEM,550098,0,0,52,52,10
-Oklahoma,State House,John Carpenter,DEM,550098,0,0,108,108,10
-Oklahoma,State House,Lauren Grotts,DEM,550098,0,0,80,80,10
+Oklahoma,State House,Madeline Scott,DEM,550098,0,0,116,116,101
+Oklahoma,State House,John Mckenna,DEM,550098,0,0,52,52,101
+Oklahoma,State House,John Carpenter,DEM,550098,0,0,108,108,101
+Oklahoma,State House,Lauren Grotts,DEM,550098,0,0,80,80,101
 Oklahoma,Governor,Christopher Barnett,REP,550099,0,0,0,0,
 Oklahoma,Governor,Dan Fisher,REP,550099,0,0,6,6,
 Oklahoma,Governor,Eric Foutch,REP,550099,0,0,1,1,
@@ -61237,9 +61237,9 @@ Oklahoma,Corporation Commissioner,Harold Spradling,REP,550150,0,0,72,72,
 Oklahoma,U.S. House,Gregory Dunson,REP,550150,0,0,55,55,05
 Oklahoma,U.S. House,Dejuan Edwards,REP,550150,0,0,40,40,05
 Oklahoma,U.S. House,Steve Russell,REP,550150,0,0,484,484,05
-Oklahoma,State House,Julie Roach,REP,550150,0,0,236,236,10
-Oklahoma,State House,Marilyn Stark,REP,550150,0,0,208,208,10
-Oklahoma,State House,Paul Abner,REP,550150,0,0,101,101,10
+Oklahoma,State House,Julie Roach,REP,550150,0,0,236,236,100
+Oklahoma,State House,Marilyn Stark,REP,550150,0,0,208,208,100
+Oklahoma,State House,Paul Abner,REP,550150,0,0,101,101,100
 Oklahoma,Governor,Chris Powell,LIB,550150,0,0,1,1,
 Oklahoma,Governor,Rex Lawhorn,LIB,550150,0,0,1,1,
 Oklahoma,Governor,Joe Exotic,LIB,550150,0,0,0,0,
@@ -61259,8 +61259,8 @@ Oklahoma,U.S. House,Elysabeth Britt,DEM,550150,0,0,70,70,05
 Oklahoma,U.S. House,Tom Guild,DEM,550150,0,0,73,73,05
 Oklahoma,U.S. House,Tyson Todd Meade,DEM,550150,0,0,20,20,05
 Oklahoma,U.S. House,Kendra Horn,DEM,550150,0,0,179,179,05
-Oklahoma,State House,Donald Wentroth,DEM,550150,0,0,185,185,10
-Oklahoma,State House,Zach Pearson,DEM,550150,0,0,228,228,10
+Oklahoma,State House,Donald Wentroth,DEM,550150,0,0,185,185,100
+Oklahoma,State House,Zach Pearson,DEM,550150,0,0,228,228,100
 Oklahoma,Governor,Christopher Barnett,REP,550151,0,0,6,6,
 Oklahoma,Governor,Dan Fisher,REP,550151,0,0,34,34,
 Oklahoma,Governor,Eric Foutch,REP,550151,0,0,1,1,
@@ -61295,9 +61295,9 @@ Oklahoma,Corporation Commissioner,Harold Spradling,REP,550151,0,0,68,68,
 Oklahoma,U.S. House,Gregory Dunson,REP,550151,0,0,75,75,05
 Oklahoma,U.S. House,Dejuan Edwards,REP,550151,0,0,36,36,05
 Oklahoma,U.S. House,Steve Russell,REP,550151,0,0,506,506,05
-Oklahoma,State House,Julie Roach,REP,550151,0,0,276,276,10
-Oklahoma,State House,Marilyn Stark,REP,550151,0,0,199,199,10
-Oklahoma,State House,Paul Abner,REP,550151,0,0,132,132,10
+Oklahoma,State House,Julie Roach,REP,550151,0,0,276,276,100
+Oklahoma,State House,Marilyn Stark,REP,550151,0,0,199,199,100
+Oklahoma,State House,Paul Abner,REP,550151,0,0,132,132,100
 Oklahoma,Governor,Chris Powell,LIB,550151,0,0,2,2,
 Oklahoma,Governor,Rex Lawhorn,LIB,550151,0,0,2,2,
 Oklahoma,Governor,Joe Exotic,LIB,550151,0,0,0,0,
@@ -61317,8 +61317,8 @@ Oklahoma,U.S. House,Elysabeth Britt,DEM,550151,0,0,89,89,05
 Oklahoma,U.S. House,Tom Guild,DEM,550151,0,0,61,61,05
 Oklahoma,U.S. House,Tyson Todd Meade,DEM,550151,0,0,21,21,05
 Oklahoma,U.S. House,Kendra Horn,DEM,550151,0,0,192,192,05
-Oklahoma,State House,Donald Wentroth,DEM,550151,0,0,204,204,10
-Oklahoma,State House,Zach Pearson,DEM,550151,0,0,251,251,10
+Oklahoma,State House,Donald Wentroth,DEM,550151,0,0,204,204,100
+Oklahoma,State House,Zach Pearson,DEM,550151,0,0,251,251,100
 Oklahoma,Governor,Christopher Barnett,REP,550152,0,0,0,0,
 Oklahoma,Governor,Dan Fisher,REP,550152,0,0,35,35,
 Oklahoma,Governor,Eric Foutch,REP,550152,0,0,1,1,
@@ -61353,9 +61353,9 @@ Oklahoma,Corporation Commissioner,Harold Spradling,REP,550152,0,0,62,62,
 Oklahoma,U.S. House,Gregory Dunson,REP,550152,0,0,66,66,05
 Oklahoma,U.S. House,Dejuan Edwards,REP,550152,0,0,48,48,05
 Oklahoma,U.S. House,Steve Russell,REP,550152,0,0,466,466,05
-Oklahoma,State House,Julie Roach,REP,550152,0,0,211,211,10
-Oklahoma,State House,Marilyn Stark,REP,550152,0,0,232,232,10
-Oklahoma,State House,Paul Abner,REP,550152,0,0,110,110,10
+Oklahoma,State House,Julie Roach,REP,550152,0,0,211,211,100
+Oklahoma,State House,Marilyn Stark,REP,550152,0,0,232,232,100
+Oklahoma,State House,Paul Abner,REP,550152,0,0,110,110,100
 Oklahoma,Governor,Chris Powell,LIB,550152,0,0,1,1,
 Oklahoma,Governor,Rex Lawhorn,LIB,550152,0,0,2,2,
 Oklahoma,Governor,Joe Exotic,LIB,550152,0,0,0,0,
@@ -61375,8 +61375,8 @@ Oklahoma,U.S. House,Elysabeth Britt,DEM,550152,0,0,82,82,05
 Oklahoma,U.S. House,Tom Guild,DEM,550152,0,0,63,63,05
 Oklahoma,U.S. House,Tyson Todd Meade,DEM,550152,0,0,21,21,05
 Oklahoma,U.S. House,Kendra Horn,DEM,550152,0,0,178,178,05
-Oklahoma,State House,Donald Wentroth,DEM,550152,0,0,174,174,10
-Oklahoma,State House,Zach Pearson,DEM,550152,0,0,233,233,10
+Oklahoma,State House,Donald Wentroth,DEM,550152,0,0,174,174,100
+Oklahoma,State House,Zach Pearson,DEM,550152,0,0,233,233,100
 Oklahoma,Governor,Christopher Barnett,REP,550153,0,0,6,6,
 Oklahoma,Governor,Dan Fisher,REP,550153,0,0,37,37,
 Oklahoma,Governor,Eric Foutch,REP,550153,0,0,5,5,
@@ -61411,9 +61411,9 @@ Oklahoma,Corporation Commissioner,Harold Spradling,REP,550153,0,0,79,79,
 Oklahoma,U.S. House,Gregory Dunson,REP,550153,0,0,91,91,05
 Oklahoma,U.S. House,Dejuan Edwards,REP,550153,0,0,28,28,05
 Oklahoma,U.S. House,Steve Russell,REP,550153,0,0,530,530,05
-Oklahoma,State House,Julie Roach,REP,550153,0,0,280,280,10
-Oklahoma,State House,Marilyn Stark,REP,550153,0,0,217,217,10
-Oklahoma,State House,Paul Abner,REP,550153,0,0,125,125,10
+Oklahoma,State House,Julie Roach,REP,550153,0,0,280,280,100
+Oklahoma,State House,Marilyn Stark,REP,550153,0,0,217,217,100
+Oklahoma,State House,Paul Abner,REP,550153,0,0,125,125,100
 Oklahoma,Governor,Chris Powell,LIB,550153,0,0,4,4,
 Oklahoma,Governor,Rex Lawhorn,LIB,550153,0,0,2,2,
 Oklahoma,Governor,Joe Exotic,LIB,550153,0,0,1,1,
@@ -61433,8 +61433,8 @@ Oklahoma,U.S. House,Elysabeth Britt,DEM,550153,0,0,66,66,05
 Oklahoma,U.S. House,Tom Guild,DEM,550153,0,0,55,55,05
 Oklahoma,U.S. House,Tyson Todd Meade,DEM,550153,0,0,17,17,05
 Oklahoma,U.S. House,Kendra Horn,DEM,550153,0,0,214,214,05
-Oklahoma,State House,Donald Wentroth,DEM,550153,0,0,243,243,10
-Oklahoma,State House,Zach Pearson,DEM,550153,0,0,217,217,10
+Oklahoma,State House,Donald Wentroth,DEM,550153,0,0,243,243,100
+Oklahoma,State House,Zach Pearson,DEM,550153,0,0,217,217,100
 Oklahoma,Governor,Christopher Barnett,REP,550154,0,0,12,12,
 Oklahoma,Governor,Dan Fisher,REP,550154,0,0,24,24,
 Oklahoma,Governor,Eric Foutch,REP,550154,0,0,1,1,
@@ -61653,9 +61653,9 @@ Oklahoma,State Senate,Tim Haws,REP,550157,0,0,1,1,30
 Oklahoma,State Senate,Evan Vincent,REP,550157,0,0,0,0,30
 Oklahoma,State Senate,Eric Roberts,REP,550157,0,0,1,1,30
 Oklahoma,State Senate,Erick Harris,REP,550157,0,0,1,1,30
-Oklahoma,State House,Julie Roach,REP,550157,0,0,2,2,10
-Oklahoma,State House,Marilyn Stark,REP,550157,0,0,2,2,10
-Oklahoma,State House,Paul Abner,REP,550157,0,0,1,1,10
+Oklahoma,State House,Julie Roach,REP,550157,0,0,2,2,100
+Oklahoma,State House,Marilyn Stark,REP,550157,0,0,2,2,100
+Oklahoma,State House,Paul Abner,REP,550157,0,0,1,1,100
 Oklahoma,Governor,Chris Powell,LIB,550157,0,0,0,0,
 Oklahoma,Governor,Rex Lawhorn,LIB,550157,0,0,0,0,
 Oklahoma,Governor,Joe Exotic,LIB,550157,0,0,0,0,
@@ -61677,8 +61677,8 @@ Oklahoma,U.S. House,Tyson Todd Meade,DEM,550157,0,0,4,4,05
 Oklahoma,U.S. House,Kendra Horn,DEM,550157,0,0,6,6,05
 Oklahoma,State Senate,Julia Kirt,DEM,550157,0,0,13,13,30
 Oklahoma,State Senate,Larry Dean Buss,DEM,550157,0,0,7,7,30
-Oklahoma,State House,Donald Wentroth,DEM,550157,0,0,3,3,10
-Oklahoma,State House,Zach Pearson,DEM,550157,0,0,17,17,10
+Oklahoma,State House,Donald Wentroth,DEM,550157,0,0,3,3,100
+Oklahoma,State House,Zach Pearson,DEM,550157,0,0,17,17,100
 Oklahoma,Governor,Christopher Barnett,REP,550158,0,0,6,6,
 Oklahoma,Governor,Dan Fisher,REP,550158,0,0,25,25,
 Oklahoma,Governor,Eric Foutch,REP,550158,0,0,2,2,
@@ -61713,9 +61713,9 @@ Oklahoma,Corporation Commissioner,Harold Spradling,REP,550158,0,0,46,46,
 Oklahoma,U.S. House,Gregory Dunson,REP,550158,0,0,25,25,05
 Oklahoma,U.S. House,Dejuan Edwards,REP,550158,0,0,34,34,05
 Oklahoma,U.S. House,Steve Russell,REP,550158,0,0,292,292,05
-Oklahoma,State House,Julie Roach,REP,550158,0,0,176,176,10
-Oklahoma,State House,Marilyn Stark,REP,550158,0,0,117,117,10
-Oklahoma,State House,Paul Abner,REP,550158,0,0,46,46,10
+Oklahoma,State House,Julie Roach,REP,550158,0,0,176,176,100
+Oklahoma,State House,Marilyn Stark,REP,550158,0,0,117,117,100
+Oklahoma,State House,Paul Abner,REP,550158,0,0,46,46,100
 Oklahoma,Governor,Chris Powell,LIB,550158,0,0,4,4,
 Oklahoma,Governor,Rex Lawhorn,LIB,550158,0,0,1,1,
 Oklahoma,Governor,Joe Exotic,LIB,550158,0,0,0,0,
@@ -61735,8 +61735,8 @@ Oklahoma,U.S. House,Elysabeth Britt,DEM,550158,0,0,63,63,05
 Oklahoma,U.S. House,Tom Guild,DEM,550158,0,0,40,40,05
 Oklahoma,U.S. House,Tyson Todd Meade,DEM,550158,0,0,23,23,05
 Oklahoma,U.S. House,Kendra Horn,DEM,550158,0,0,152,152,05
-Oklahoma,State House,Donald Wentroth,DEM,550158,0,0,151,151,10
-Oklahoma,State House,Zach Pearson,DEM,550158,0,0,190,190,10
+Oklahoma,State House,Donald Wentroth,DEM,550158,0,0,151,151,100
+Oklahoma,State House,Zach Pearson,DEM,550158,0,0,190,190,100
 Oklahoma,Governor,Christopher Barnett,REP,550159,0,0,1,1,
 Oklahoma,Governor,Dan Fisher,REP,550159,0,0,55,55,
 Oklahoma,Governor,Eric Foutch,REP,550159,0,0,5,5,
@@ -61771,9 +61771,9 @@ Oklahoma,Corporation Commissioner,Harold Spradling,REP,550159,0,0,44,44,
 Oklahoma,U.S. House,Gregory Dunson,REP,550159,0,0,43,43,05
 Oklahoma,U.S. House,Dejuan Edwards,REP,550159,0,0,34,34,05
 Oklahoma,U.S. House,Steve Russell,REP,550159,0,0,333,333,05
-Oklahoma,State House,Julie Roach,REP,550159,0,0,196,196,10
-Oklahoma,State House,Marilyn Stark,REP,550159,0,0,117,117,10
-Oklahoma,State House,Paul Abner,REP,550159,0,0,87,87,10
+Oklahoma,State House,Julie Roach,REP,550159,0,0,196,196,100
+Oklahoma,State House,Marilyn Stark,REP,550159,0,0,117,117,100
+Oklahoma,State House,Paul Abner,REP,550159,0,0,87,87,100
 Oklahoma,Governor,Chris Powell,LIB,550159,0,0,1,1,
 Oklahoma,Governor,Rex Lawhorn,LIB,550159,0,0,2,2,
 Oklahoma,Governor,Joe Exotic,LIB,550159,0,0,2,2,
@@ -61793,8 +61793,8 @@ Oklahoma,U.S. House,Elysabeth Britt,DEM,550159,0,0,82,82,05
 Oklahoma,U.S. House,Tom Guild,DEM,550159,0,0,69,69,05
 Oklahoma,U.S. House,Tyson Todd Meade,DEM,550159,0,0,28,28,05
 Oklahoma,U.S. House,Kendra Horn,DEM,550159,0,0,164,164,05
-Oklahoma,State House,Donald Wentroth,DEM,550159,0,0,238,238,10
-Oklahoma,State House,Zach Pearson,DEM,550159,0,0,196,196,10
+Oklahoma,State House,Donald Wentroth,DEM,550159,0,0,238,238,100
+Oklahoma,State House,Zach Pearson,DEM,550159,0,0,196,196,100
 Oklahoma,Governor,Christopher Barnett,REP,550160,0,0,5,5,
 Oklahoma,Governor,Dan Fisher,REP,550160,0,0,22,22,
 Oklahoma,Governor,Eric Foutch,REP,550160,0,0,0,0,
@@ -61829,9 +61829,9 @@ Oklahoma,Corporation Commissioner,Harold Spradling,REP,550160,0,0,64,64,
 Oklahoma,U.S. House,Gregory Dunson,REP,550160,0,0,42,42,05
 Oklahoma,U.S. House,Dejuan Edwards,REP,550160,0,0,20,20,05
 Oklahoma,U.S. House,Steve Russell,REP,550160,0,0,514,514,05
-Oklahoma,State House,Julie Roach,REP,550160,0,0,198,198,10
-Oklahoma,State House,Marilyn Stark,REP,550160,0,0,256,256,10
-Oklahoma,State House,Paul Abner,REP,550160,0,0,102,102,10
+Oklahoma,State House,Julie Roach,REP,550160,0,0,198,198,100
+Oklahoma,State House,Marilyn Stark,REP,550160,0,0,256,256,100
+Oklahoma,State House,Paul Abner,REP,550160,0,0,102,102,100
 Oklahoma,Governor,Chris Powell,LIB,550160,0,0,2,2,
 Oklahoma,Governor,Rex Lawhorn,LIB,550160,0,0,2,2,
 Oklahoma,Governor,Joe Exotic,LIB,550160,0,0,0,0,
@@ -61851,8 +61851,8 @@ Oklahoma,U.S. House,Elysabeth Britt,DEM,550160,0,0,30,30,05
 Oklahoma,U.S. House,Tom Guild,DEM,550160,0,0,39,39,05
 Oklahoma,U.S. House,Tyson Todd Meade,DEM,550160,0,0,8,8,05
 Oklahoma,U.S. House,Kendra Horn,DEM,550160,0,0,96,96,05
-Oklahoma,State House,Donald Wentroth,DEM,550160,0,0,137,137,10
-Oklahoma,State House,Zach Pearson,DEM,550160,0,0,69,69,10
+Oklahoma,State House,Donald Wentroth,DEM,550160,0,0,137,137,100
+Oklahoma,State House,Zach Pearson,DEM,550160,0,0,69,69,100
 Oklahoma,Governor,Christopher Barnett,REP,550161,0,0,2,2,
 Oklahoma,Governor,Dan Fisher,REP,550161,0,0,13,13,
 Oklahoma,Governor,Eric Foutch,REP,550161,0,0,0,0,
@@ -61894,9 +61894,9 @@ Oklahoma,State Senate,Tim Haws,REP,550161,0,0,27,27,30
 Oklahoma,State Senate,Evan Vincent,REP,550161,0,0,10,10,30
 Oklahoma,State Senate,Eric Roberts,REP,550161,0,0,34,34,30
 Oklahoma,State Senate,Erick Harris,REP,550161,0,0,19,19,30
-Oklahoma,State House,Julie Roach,REP,550161,0,0,60,60,10
-Oklahoma,State House,Marilyn Stark,REP,550161,0,0,69,69,10
-Oklahoma,State House,Paul Abner,REP,550161,0,0,33,33,10
+Oklahoma,State House,Julie Roach,REP,550161,0,0,60,60,100
+Oklahoma,State House,Marilyn Stark,REP,550161,0,0,69,69,100
+Oklahoma,State House,Paul Abner,REP,550161,0,0,33,33,100
 Oklahoma,Governor,Chris Powell,LIB,550161,0,0,5,5,
 Oklahoma,Governor,Rex Lawhorn,LIB,550161,0,0,1,1,
 Oklahoma,Governor,Joe Exotic,LIB,550161,0,0,1,1,
@@ -61918,8 +61918,8 @@ Oklahoma,U.S. House,Tyson Todd Meade,DEM,550161,0,0,16,16,05
 Oklahoma,U.S. House,Kendra Horn,DEM,550161,0,0,128,128,05
 Oklahoma,State Senate,Julia Kirt,DEM,550161,0,0,273,273,30
 Oklahoma,State Senate,Larry Dean Buss,DEM,550161,0,0,49,49,30
-Oklahoma,State House,Donald Wentroth,DEM,550161,0,0,124,124,10
-Oklahoma,State House,Zach Pearson,DEM,550161,0,0,198,198,10
+Oklahoma,State House,Donald Wentroth,DEM,550161,0,0,124,124,100
+Oklahoma,State House,Zach Pearson,DEM,550161,0,0,198,198,100
 Oklahoma,Governor,Christopher Barnett,REP,550162,0,0,1,1,
 Oklahoma,Governor,Dan Fisher,REP,550162,0,0,28,28,
 Oklahoma,Governor,Eric Foutch,REP,550162,0,0,1,1,
@@ -67009,10 +67009,10 @@ Oklahoma,Corporation Commissioner,Harold Spradling,REP,550253,0,0,28,28,
 Oklahoma,U.S. House,Gregory Dunson,REP,550253,0,0,28,28,05
 Oklahoma,U.S. House,Dejuan Edwards,REP,550253,0,0,15,15,05
 Oklahoma,U.S. House,Steve Russell,REP,550253,0,0,155,155,05
-Oklahoma,State House,Tess Teague,REP,550253,0,0,70,70,10
-Oklahoma,State House,Robert Manger,REP,550253,0,0,67,67,10
-Oklahoma,State House,Mike Dickson,REP,550253,0,0,17,17,10
-Oklahoma,State House,Rick Horner,REP,550253,0,0,44,44,10
+Oklahoma,State House,Tess Teague,REP,550253,0,0,70,70,101
+Oklahoma,State House,Robert Manger,REP,550253,0,0,67,67,101
+Oklahoma,State House,Mike Dickson,REP,550253,0,0,17,17,101
+Oklahoma,State House,Rick Horner,REP,550253,0,0,44,44,101
 Oklahoma,Governor,Chris Powell,LIB,550253,0,0,0,0,
 Oklahoma,Governor,Rex Lawhorn,LIB,550253,0,0,0,0,
 Oklahoma,Governor,Joe Exotic,LIB,550253,0,0,0,0,
@@ -67032,10 +67032,10 @@ Oklahoma,U.S. House,Elysabeth Britt,DEM,550253,0,0,16,16,05
 Oklahoma,U.S. House,Tom Guild,DEM,550253,0,0,15,15,05
 Oklahoma,U.S. House,Tyson Todd Meade,DEM,550253,0,0,3,3,05
 Oklahoma,U.S. House,Kendra Horn,DEM,550253,0,0,34,34,05
-Oklahoma,State House,Madeline Scott,DEM,550253,0,0,27,27,10
-Oklahoma,State House,John Mckenna,DEM,550253,0,0,7,7,10
-Oklahoma,State House,John Carpenter,DEM,550253,0,0,27,27,10
-Oklahoma,State House,Lauren Grotts,DEM,550253,0,0,16,16,10
+Oklahoma,State House,Madeline Scott,DEM,550253,0,0,27,27,101
+Oklahoma,State House,John Mckenna,DEM,550253,0,0,7,7,101
+Oklahoma,State House,John Carpenter,DEM,550253,0,0,27,27,101
+Oklahoma,State House,Lauren Grotts,DEM,550253,0,0,16,16,101
 Oklahoma,Governor,Christopher Barnett,REP,550254,0,0,9,9,
 Oklahoma,Governor,Dan Fisher,REP,550254,0,0,58,58,
 Oklahoma,Governor,Eric Foutch,REP,550254,0,0,4,4,
@@ -67070,10 +67070,10 @@ Oklahoma,Corporation Commissioner,Harold Spradling,REP,550254,0,0,89,89,
 Oklahoma,U.S. House,Gregory Dunson,REP,550254,0,0,67,67,05
 Oklahoma,U.S. House,Dejuan Edwards,REP,550254,0,0,32,32,05
 Oklahoma,U.S. House,Steve Russell,REP,550254,0,0,497,497,05
-Oklahoma,State House,Tess Teague,REP,550254,0,0,253,253,10
-Oklahoma,State House,Robert Manger,REP,550254,0,0,160,160,10
-Oklahoma,State House,Mike Dickson,REP,550254,0,0,65,65,10
-Oklahoma,State House,Rick Horner,REP,550254,0,0,120,120,10
+Oklahoma,State House,Tess Teague,REP,550254,0,0,253,253,101
+Oklahoma,State House,Robert Manger,REP,550254,0,0,160,160,101
+Oklahoma,State House,Mike Dickson,REP,550254,0,0,65,65,101
+Oklahoma,State House,Rick Horner,REP,550254,0,0,120,120,101
 Oklahoma,Governor,Chris Powell,LIB,550254,0,0,2,2,
 Oklahoma,Governor,Rex Lawhorn,LIB,550254,0,0,0,0,
 Oklahoma,Governor,Joe Exotic,LIB,550254,0,0,2,2,
@@ -67093,10 +67093,10 @@ Oklahoma,U.S. House,Elysabeth Britt,DEM,550254,0,0,34,34,05
 Oklahoma,U.S. House,Tom Guild,DEM,550254,0,0,36,36,05
 Oklahoma,U.S. House,Tyson Todd Meade,DEM,550254,0,0,18,18,05
 Oklahoma,U.S. House,Kendra Horn,DEM,550254,0,0,119,119,05
-Oklahoma,State House,Madeline Scott,DEM,550254,0,0,93,93,10
-Oklahoma,State House,John Mckenna,DEM,550254,0,0,33,33,10
-Oklahoma,State House,John Carpenter,DEM,550254,0,0,64,64,10
-Oklahoma,State House,Lauren Grotts,DEM,550254,0,0,61,61,10
+Oklahoma,State House,Madeline Scott,DEM,550254,0,0,93,93,101
+Oklahoma,State House,John Mckenna,DEM,550254,0,0,33,33,101
+Oklahoma,State House,John Carpenter,DEM,550254,0,0,64,64,101
+Oklahoma,State House,Lauren Grotts,DEM,550254,0,0,61,61,101
 Oklahoma,Governor,Christopher Barnett,REP,550255,0,0,0,0,
 Oklahoma,Governor,Dan Fisher,REP,550255,0,0,0,0,
 Oklahoma,Governor,Eric Foutch,REP,550255,0,0,0,0,
@@ -67348,13 +67348,13 @@ Oklahoma,State House,Colin Russell,REP,559999,44,15,0,59,94
 Oklahoma,State House,Jason Sansone,REP,559999,75,29,0,104,94
 Oklahoma,State House,Annette Williams,REP,559999,170,76,0,246,96
 Oklahoma,State House,Lewis Moore,REP,559999,198,92,0,290,96
-Oklahoma,State House,Julie Roach,REP,559999,113,50,0,163,10
-Oklahoma,State House,Marilyn Stark,REP,559999,84,41,0,125,10
-Oklahoma,State House,Paul Abner,REP,559999,65,29,0,94,10
-Oklahoma,State House,Tess Teague,REP,559999,77,32,0,109,10
-Oklahoma,State House,Robert Manger,REP,559999,112,18,0,130,10
-Oklahoma,State House,Mike Dickson,REP,559999,37,10,0,47,10
-Oklahoma,State House,Rick Horner,REP,559999,53,23,0,76,10
+Oklahoma,State House,Julie Roach,REP,559999,113,50,0,163,100
+Oklahoma,State House,Marilyn Stark,REP,559999,84,41,0,125,100
+Oklahoma,State House,Paul Abner,REP,559999,65,29,0,94,100
+Oklahoma,State House,Tess Teague,REP,559999,77,32,0,109,101
+Oklahoma,State House,Robert Manger,REP,559999,112,18,0,130,101
+Oklahoma,State House,Mike Dickson,REP,559999,37,10,0,47,101
+Oklahoma,State House,Rick Horner,REP,559999,53,23,0,76,101
 Oklahoma,Governor,Chris Powell,LIB,559999,20,18,0,38,
 Oklahoma,Governor,Rex Lawhorn,LIB,559999,13,5,0,18,
 Oklahoma,Governor,Joe Exotic,LIB,559999,8,5,0,13,
@@ -67402,12 +67402,12 @@ Oklahoma,State House,Nkem House,DEM,559999,67,131,0,198,99
 Oklahoma,State House,Ajay Pittman,DEM,559999,67,147,0,214,99
 Oklahoma,State House,Crentha Sequoya Turner,DEM,559999,20,34,0,54,99
 Oklahoma,State House,Steve Davis,DEM,559999,27,58,0,85,99
-Oklahoma,State House,Donald Wentroth,DEM,559999,112,57,0,169,10
-Oklahoma,State House,Zach Pearson,DEM,559999,81,49,0,130,10
-Oklahoma,State House,Madeline Scott,DEM,559999,72,22,0,94,10
-Oklahoma,State House,John Mckenna,DEM,559999,23,14,0,37,10
-Oklahoma,State House,John Carpenter,DEM,559999,44,19,0,63,10
-Oklahoma,State House,Lauren Grotts,DEM,559999,22,30,0,52,10
+Oklahoma,State House,Donald Wentroth,DEM,559999,112,57,0,169,100
+Oklahoma,State House,Zach Pearson,DEM,559999,81,49,0,130,100
+Oklahoma,State House,Madeline Scott,DEM,559999,72,22,0,94,101
+Oklahoma,State House,John Mckenna,DEM,559999,23,14,0,37,101
+Oklahoma,State House,John Carpenter,DEM,559999,44,19,0,63,101
+Oklahoma,State House,Lauren Grotts,DEM,559999,22,30,0,52,101
 Okmulgee,Governor,Christopher Barnett,REP,560004,0,0,0,0,
 Okmulgee,Governor,Dan Fisher,REP,560004,0,0,2,2,
 Okmulgee,Governor,Eric Foutch,REP,560004,0,0,0,0,
