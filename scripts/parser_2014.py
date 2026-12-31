@@ -30,7 +30,7 @@ def parse_2014():
                   'race_prec_reporting'], axis=1)
 
     # extract district information
-    df['district'] = df['office'].str.extract('(\d{1,2})', expand=True)
+    df['district'] = df['office'].str.extract(r'(\d{1,3})', expand=True)
 
     # clean up office descriptions
     df.loc[df['office'].str.contains(
